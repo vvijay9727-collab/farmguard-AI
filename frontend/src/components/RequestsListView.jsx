@@ -7,6 +7,7 @@ import {
   REQUEST_STATUS_META,
   listMyPurchaseRequests,
 } from "../services/transactionService";
+import { apiUrl } from "../services/api";
 import { BigButton } from "../components/BigButton";
 
 const FILTER_OPTIONS = [
@@ -161,7 +162,7 @@ export function RequestsListView({
                     <div className="h-20 w-20 shrink-0 overflow-hidden rounded-2xl border border-green-200 bg-green-50">
                       {reqItem.product?.firstImage ? (
                         <img
-                          src={reqItem.product.firstImage}
+                          src={apiUrl(reqItem.product.firstImage)}
                           alt={reqItem.product.productName}
                           className="h-full w-full object-cover"
                         />

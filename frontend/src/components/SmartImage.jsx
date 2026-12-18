@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Image as ImageIcon, ImageOff } from "lucide-react";
 import { useLowData } from "../context/LowDataContext";
 import { useTranslation } from "../hooks/useTranslation";
+import { apiUrl } from "../services/api";
 
 /**
  * Data-aware image component:
@@ -58,11 +59,16 @@ export function SmartImage({
     thumbnailUrl &&
     imageUrl &&
     thumbnailUrl !== imageUrl;
+  const selectedImageUrl = apiUrl(lowDataMode ? thumbnailUrl || imageUrl : primarySrc);
 
   return (
     <img
-      src={lowDataMode ? thumbnailUrl || imageUrl : primarySrc}
-      srcSet={hasResponsivePair ? `${thumbnailUrl} 320w, ${imageUrl} 1024w` : undefined}
+      src={selectedImageUrl}
+      srcSet={
+        hasResponsivePair
+          ? `${apiUrl(thumbnailUrl)} 320w, ${apiUrl(imageUrl)} 1024w`
+          : undefined
+      }
       sizes={hasResponsivePair ? "(max-width: 640px) 320px, 640px" : undefined}
       alt={alt}
       loading="lazy"

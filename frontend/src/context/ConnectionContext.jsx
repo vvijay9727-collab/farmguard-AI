@@ -10,6 +10,7 @@ import {
 import { useAuth } from "./AuthContext";
 import { getQueueCounts } from "../offline/offlineDb";
 import { processSyncQueue } from "../offline/syncEngine";
+import { apiUrl } from "../services/api";
 
 const ConnectionContext = createContext(null);
 
@@ -75,7 +76,7 @@ export function ConnectionProvider({ children }) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 5000);
     try {
-      const res = await fetch("/api/health", {
+      const res = await fetch(apiUrl("/api/health"), {
         method: "GET",
         cache: "no-store",
         signal: controller.signal,

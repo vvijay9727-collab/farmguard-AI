@@ -30,6 +30,7 @@ import {
   isSupportedImageFile,
 } from "../utils/imageCompressor";
 import { BigButton } from "../components/BigButton";
+import { apiUrl } from "../services/api";
 
 const MAX_IMAGES = 5;
 const MAX_UPLOAD_BYTES = 2 * 1024 * 1024;
@@ -664,7 +665,7 @@ export function ProductFormPage() {
                         className="relative overflow-hidden rounded-2xl border border-green-200 bg-green-50"
                       >
                         <img
-                          src={imgPath}
+                          src={apiUrl(imgPath)}
                           alt={productName}
                           className="h-28 w-full object-cover"
                         />

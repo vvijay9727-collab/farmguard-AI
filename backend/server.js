@@ -45,20 +45,18 @@ function normalizeOrigin(origin) {
 
 function getAllowedCorsOrigins() {
   const isProd = process.env.NODE_ENV === "production";
-  const rawList = [
-    ...(process.env.CORS_ORIGINS || "").split(","),
-    ...(process.env.FRONTEND_URL || "").split(","),
-  ]
+  const rawList = (process.env.CORS_ORIGIN || "")
+    .split(",")
     .map(normalizeOrigin)
-    .filter((item) => item && item !== "*");
+    .filter(
+      (item) =>
+        item &&
+        !item.includes("*") &&
+        (!isProd || item.toLowerCase() !== "http://localhost:5173")
+    );
 
   if (!isProd) {
-    rawList.push(
-      "http://localhost:5173",
-      "http://localhost:4173",
-      "http://127.0.0.1:5173",
-      "http://127.0.0.1:4173"
-    );
+    rawList.push("http://localhost:5173");
   }
   return new Set(rawList);
 }
@@ -82,6 +80,7 @@ app.use(
       }
       return callback(new Error("Origin not allowed by CORS"));
     },
+    allowedHeaders: ["Content-Type", "Authorization", "Idempotency-Key"],
     credentials: true,
   })
 );

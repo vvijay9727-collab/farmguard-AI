@@ -1,5 +1,19 @@
 const TOKEN_KEY = "farmguard_auth_token";
 
+const configuredApiUrl = import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, "");
+export const API_BASE_URL =
+  configuredApiUrl || (import.meta.env.DEV ? "http://localhost:5000" : "");
+
+export function apiUrl(path) {
+  if (/^[a-z][a-z\d+.-]*:/i.test(path) || path.startsWith("//")) {
+    return path;
+  }
+
+  const baseUrl = API_BASE_URL.replace(/\/api$/i, "");
+  const normalizedPath = path.startsWith("/") ? path : `/${path}`;
+  return `${baseUrl}${normalizedPath}`;
+}
+
 export function getStoredToken() {
   try {
     return window.localStorage.getItem(TOKEN_KEY);
@@ -32,7 +46,7 @@ export function isNetworkFailureError(err) {
   if (msg.includes("failed to fetch") || msg.includes("networkerror")) {
     return true;
   }
-  // Vite dev proxy returns 500/502/504 with empty JSON body when backend is unreachable
+  // A 5xx response without an error payload usually means the backend is unreachable.
   if (err.status >= 500 && !err.data?.error) {
     return true;
   }
@@ -57,7 +71,7 @@ export async function apiRequest(
 
   let response;
   try {
-    response = await fetch(path, {
+    response = await fetch(apiUrl(path), {
       method,
       headers,
       body:

@@ -1,4 +1,4 @@
-import { apiRequest, getStoredToken } from "./api";
+import { apiRequest, apiUrl, getStoredToken } from "./api";
 
 export const SEVERITY_META = {
   low: {
@@ -64,11 +64,14 @@ export async function fetchAuthorizedDiseaseImageUrl(reportId) {
   const token = getStoredToken();
   if (!token || !reportId) return null;
 
-  const response = await fetch(`/api/disease-detection/${reportId}/image`, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-    },
-  });
+  const response = await fetch(
+    apiUrl(`/api/disease-detection/${reportId}/image`),
+    {
+      headers: {
+        Authorization: `Bearer ${token}`,
+      },
+    }
+  );
   if (!response.ok) {
     return null;
   }

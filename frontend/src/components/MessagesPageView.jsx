@@ -9,6 +9,7 @@ import {
 import { useTranslation } from "../hooks/useTranslation";
 import { listConversations } from "../services/messageService";
 import { REQUEST_STATUS_META } from "../services/transactionService";
+import { apiUrl } from "../services/api";
 import { BigButton } from "./BigButton";
 import { ChatPanel } from "./ChatPanel";
 
@@ -133,7 +134,7 @@ export function MessagesPageView({ role }) {
                   <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-green-200 bg-green-50">
                     {conv.product?.firstImage ? (
                       <img
-                        src={conv.product.firstImage}
+                        src={apiUrl(conv.product.firstImage)}
                         alt={conv.product.productName}
                         className="h-full w-full object-cover"
                       />

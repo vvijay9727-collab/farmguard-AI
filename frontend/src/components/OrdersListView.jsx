@@ -4,6 +4,7 @@ import { ArrowLeft, ClipboardList, Eye, ImageOff, User } from "lucide-react";
 import { useTranslation } from "../hooks/useTranslation";
 import { getUnitLabel } from "../services/productService";
 import { ORDER_STATUS_META, listMyOrders } from "../services/transactionService";
+import { apiUrl } from "../services/api";
 import { BigButton } from "./BigButton";
 
 export function OrdersListView({ role }) {
@@ -107,7 +108,7 @@ export function OrdersListView({ role }) {
                     <div className="h-20 w-20 shrink-0 overflow-hidden rounded-2xl border border-green-200 bg-green-50">
                       {order.product?.firstImage ? (
                         <img
-                          src={order.product.firstImage}
+                          src={apiUrl(order.product.firstImage)}
                           alt={order.productName}
                           className="h-full w-full object-cover"
                         />

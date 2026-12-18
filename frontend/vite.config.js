@@ -23,7 +23,7 @@ export default defineConfig({
         runtimeCaching: [
           {
             // Uploaded product images: CacheFirst
-            urlPattern: /^\/uploads\/.*/i,
+            urlPattern: /\/uploads\/.*/i,
             handler: "CacheFirst",
             options: {
               cacheName: "fg-uploads-cache",
@@ -117,15 +117,5 @@ export default defineConfig({
   },
   server: {
     port: 5173,
-    proxy: {
-      "/api": {
-        target: "http://localhost:5000",
-        changeOrigin: true,
-      },
-      "/uploads": {
-        target: "http://localhost:5000",
-        changeOrigin: true,
-      },
-    },
   },
 });

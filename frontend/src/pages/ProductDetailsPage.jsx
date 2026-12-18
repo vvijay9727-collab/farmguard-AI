@@ -18,6 +18,7 @@ import { formatLocalizedDate } from "../services/farmService";
 import { getCategoryLabel, getUnitLabel } from "../services/productService";
 import { fetchMarketplaceProductById } from "../services/marketplaceService";
 import { createPurchaseRequest } from "../services/transactionService";
+import { apiUrl } from "../services/api";
 import { BigButton } from "../components/BigButton";
 import { SmartImage } from "../components/SmartImage";
 
@@ -189,7 +190,7 @@ export function ProductDetailsPage() {
                     ].join(" ")}
                   >
                     <img
-                      src={img}
+                      src={apiUrl(img)}
                       alt={`${product.productName} ${idx + 1}`}
                       className="h-full w-full object-cover"
                     />

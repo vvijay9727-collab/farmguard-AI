@@ -5,6 +5,7 @@ import { useTranslation } from "../hooks/useTranslation";
 import { formatLocalizedDate } from "../services/farmService";
 import { getCategoryLabel, getUnitLabel } from "../services/productService";
 import { fetchCompareProducts } from "../services/marketplaceService";
+import { apiUrl } from "../services/api";
 import { BigButton } from "../components/BigButton";
 
 export function CompareProductsPage() {
@@ -107,7 +108,7 @@ export function CompareProductsPage() {
                   <div className="h-40 w-full overflow-hidden rounded-2xl border border-green-200 bg-green-50">
                     {product.firstImage ? (
                       <img
-                        src={product.firstImage}
+                        src={apiUrl(product.firstImage)}
                         alt={product.productName}
                         className="h-full w-full object-cover"
                       />
