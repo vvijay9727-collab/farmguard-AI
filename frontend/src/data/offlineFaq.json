@@ -1,0 +1,962 @@
+[
+  {
+    "id": "faq-01-en",
+    "topicId": "faq-01",
+    "language": "en",
+    "category": "leaves_pests",
+    "question": "Why are my crop leaves turning yellow?",
+    "keywords": ["yellow", "leaves", "pale", "paddy", "chlorosis", "drainage", "nutrients"],
+    "answer": "1. Check if extra water is standing around the roots and drain it out.\n2. Feel the soil depth: both too much water and severe dryness can turn leaves yellow.\n3. Check under the leaves for small insects or spots.\n4. Ask your local agriculture officer to inspect a leaf sample before applying any treatment.",
+    "safetyNote": "Do not apply chemical sprays or fertilizers without confirming the real cause and correct product with your local agriculture officer (RBK / KVK) or a licensed dealer."
+  },
+  {
+    "id": "faq-01-te",
+    "topicId": "faq-01",
+    "language": "te",
+    "category": "leaves_pests",
+    "question": "నా పంట ఆకులు పసుపు రంగులోకి ఎందుకు మారుతున్నాయి?",
+    "keywords": ["ఆకులు", "పసుపు", "వరి", "పంట", "మురుగు", "పోషకాలు"],
+    "answer": "1. పొలంలో వేర్ల దగ్గర ఎక్కువ నీరు నిలిచి ఉంటే వెంటనే బయటకు తీయండి.\n2. నేల తడిని చూడండి: అతిగా నీరు లేదా తీవ్రమైన ఎండ వల్ల కూడా ఆకులు పసుపు రంగులోకి మారుతాయి.\n3. ఆకుల కింది భాగంలో చిన్న పురుగులు లేదా మచ్చలు ఉన్నాయో పరిశీలించండి.\n4. ఏదైనా వేసే ముందు మీ దగ్గరి వ్యవసాయ అధికారికి ఆకు చూపించి సలహా తీసుకోండి.",
+    "safetyNote": "అసలు కారణం తెలుసుకోకుండా ఏ మందు లేదా ఎరువు వేయవద్దు. స్థానిక వ్యవసాయ అధికారి (RBK / KVK) లేదా లైసెన్స్ ఉన్న డీలర్‌ను సంప్రదించండి."
+  },
+  {
+    "id": "faq-01-hi",
+    "topicId": "faq-01",
+    "language": "hi",
+    "category": "leaves_pests",
+    "question": "मेरी फसल की पत्तियाँ पीली क्यों हो रही हैं?",
+    "keywords": ["पीली", "पत्तियाँ", "धान", "फसल", "पानी", "पोषक"],
+    "answer": "1. जाँचें कि जड़ों के पास ज़्यादा पानी तो नहीं भरा है, और अतिरिक्त पानी बाहर निकालें।\n2. मिट्टी की नमी देखें: बहुत अधिक पानी या सूखेपन दोनों से पत्तियाँ पीली हो सकती हैं।\n3. पत्तियों के नीचे छोटे कीड़े या दाग-धब्बे देखें।\n4. कोई भी दवा डालने से पहले स्थानीय कृषि अधिकारी को पत्ती दिखाकर सही सलाह लें।",
+    "safetyNote": "असली कारण जाने बिना कोई रासायनिक छिड़काव या खाद न डालें। हमेशा कृषि अधिकारी (KVK) या लाइसेंस प्राप्त विक्रेता से पुष्टि करें।"
+  },
+  {
+    "id": "faq-02-en",
+    "topicId": "faq-02",
+    "language": "en",
+    "category": "leaves_pests",
+    "question": "What should I do if worms or caterpillars are eating leaves?",
+    "keywords": ["worms", "caterpillars", "holes", "chewing", "leaves", "pest"],
+    "answer": "1. Walk the field early in the morning to see how many plants have fresh leaf holes.\n2. Hand-pick and destroy visible egg masses or large caterpillars in small plots.\n3. Keep field bunds clean of weeds where worms hide.\n4. If damage is spreading fast, show affected leaves to your local agriculture officer.",
+    "safetyNote": "Confirm any pest control product and its label instructions with a licensed agri-input dealer or local agriculture officer before use."
+  },
+  {
+    "id": "faq-02-te",
+    "topicId": "faq-02",
+    "language": "te",
+    "category": "leaves_pests",
+    "question": "పురుగులు లేదా గొంగళి పురుగులు ఆకులను తింటుంటే ఏం చేయాలి?",
+    "keywords": ["పురుగులు", "గొంగళి", "రంధ్రాలు", "ఆకులు", "నష్టం"],
+    "answer": "1. ఉదయాన్నే పొలంలో తిరిగి ఎన్ని మొక్కల ఆకులకు కొత్తగా రంధ్రాలు పడ్డాయో చూడండి.\n2. చిన్న పొలాల్లో కనిపించే గుడ్ల సమూహాలను లేదా పెద్ద పురుగులను చేతితో తీసి నాశనం చేయండి.\n3. పురుగులు దాక్కునే గట్లపై ఉన్న కలుపు మొక్కలను శుభ్రంగా ఉంచండి.\n4. నష్టం వేగంగా పెరుగుతుంటే వ్యవసాయ అధికారికి ఆకులను చూపించండి.",
+    "safetyNote": "ఏ పురుగుమందునైనా వాడే ముందు స్థానిక వ్యవసాయ అధికారి లేదా లైసెన్స్ పొందిన డీలర్ ద్వారా సరైన ఉత్పత్తిని నిర్ధారించుకోండి."
+  },
+  {
+    "id": "faq-02-hi",
+    "topicId": "faq-02",
+    "language": "hi",
+    "category": "leaves_pests",
+    "question": "अगर सुंडी या कीड़े पत्तियाँ खा रहे हैं तो क्या करें?",
+    "keywords": ["सुंडी", "इल्ली", "कीड़े", "छेद", "पत्तियाँ"],
+    "answer": "1. सुबह जल्दी खेत में घूमकर देखें कि कितने पौधों की पत्तियों में ताज़ा छेद हैं।\n2. छोटे खेत में दिखने वाले अंडों के गुच्छे या बड़ी सुंडियों को हाथ से चुनकर नष्ट करें।\n3. मेड़ों की घास साफ रखें जहाँ कीड़े छिपते हैं।\n4. यदि नुकसान तेजी से बढ़े तो कृषि अधिकारी को प्रभावित पत्तियाँ दिखाएँ।",
+    "safetyNote": "उपयोग करने से पहले लाइसेंस वाले विक्रेता या कृषि अधिकारी से सही दवा और लेबल नियम जरूर पूछें।"
+  },
+  {
+    "id": "faq-03-en",
+    "topicId": "faq-03",
+    "language": "en",
+    "category": "leaves_pests",
+    "question": "How do I spot sucking insects like aphids or whiteflies early?",
+    "keywords": ["sucking", "aphids", "whitefly", "thrips", "curling", "sticky"],
+    "answer": "1. Gently turn over young top leaves and look closely in morning sunlight.\n2. Watch for curling leaves, sticky honeydew, or tiny flying white specks.\n3. Yellow sticky traps can help you notice pests early in vegetable plots.\n4. Contact your local agriculture extension center if curling spreads.",
+    "safetyNote": "Never mix unknown sprays together. Always ask your local agriculture officer for guidance."
+  },
+  {
+    "id": "faq-03-te",
+    "topicId": "faq-03",
+    "language": "te",
+    "category": "leaves_pests",
+    "question": "రసం పీల్చే పురుగులను (పేనుబంక, తెల్లదోమ) త్వరగా ఎలా గుర్తించాలి?",
+    "keywords": ["రసం", "పేనుబంక", "తెల్లదోమ", "ముడత", "ఆకులు"],
+    "answer": "1. ఉదయం వెలుతురులో లేత పై ఆకులను మెల్లగా తిప్పి కింద చూడండి.\n2. ఆకులు ముడుచుకుపోవడం, జిగురుగా ఉండటం లేదా చిన్న తెల్లని పురుగులు ఎగరడం గమనించండి.\n3. కూరగాయల తోటల్లో పసుపు అంటు అట్టలు పెడితే పురుగుల ఉనికి త్వరగా తెలుస్తుంది.\n4. ముడత ఎక్కువైతే స్థానిక వ్యవసాయ కేంద్రాన్ని సంప్రదించండి.",
+    "safetyNote": "తెలియని మందులను కలిపి పిచికారీ చేయవద్దు. ఎప్పుడూ వ్యవసాయ అధికారి సలహా తీసుకోండి."
+  },
+  {
+    "id": "faq-03-hi",
+    "topicId": "faq-03",
+    "language": "hi",
+    "category": "leaves_pests",
+    "question": "माहू या सफेद मक्खी जैसे रस चूसने वाले कीड़ों की शुरुआती पहचान कैसे करें?",
+    "keywords": ["माहू", "सफेद मक्खी", "रस", "मुड़ना", "कीट"],
+    "answer": "1. सुबह की रोशनी में ऊपरी नई पत्तियों को हल्के से पलटकर नीचे देखें।\n2. मुड़ी हुई पत्तियाँ, चिपचिपा पदार्थ या उड़ते हुए छोटे सफेद कीड़ों पर ध्यान दें।\n3. सब्ज़ियों में पीले चिपचिपे कार्ड लगाने से कीट जल्दी दिखते हैं।\n4. पत्तियाँ मुड़ना बढ़ने पर नजदीकी कृषि केंद्र से संपर्क करें।",
+    "safetyNote": "अनजान दवाओं को आपस में मिलाकर न छिड़कें। हमेशा कृषि अधिकारी की सलाह लें।"
+  },
+  {
+    "id": "faq-04-en",
+    "topicId": "faq-04",
+    "language": "en",
+    "category": "leaves_pests",
+    "question": "Why are plants wilting even when the soil is wet?",
+    "keywords": ["wilting", "drooping", "root", "rot", "wet", "soil"],
+    "answer": "1. Gently dig out one wilting plant and wash the roots in clean water.\n2. Check if roots look dark, soft, rotten, or damaged by white grubs.\n3. Stop heavy watering and improve drainage immediately if soil is soggy.\n4. Do not throw uprooted sick plants into irrigation channels; remove them from the field.",
+    "safetyNote": "Root wilt can spread through water. Show a fresh root sample to your local agriculture officer quickly."
+  },
+  {
+    "id": "faq-04-te",
+    "topicId": "faq-04",
+    "language": "te",
+    "category": "leaves_pests",
+    "question": "నేల తడిగా ఉన్నా మొక్కలు ఎందుకు వాడిపోతున్నాయి?",
+    "keywords": ["వాడిపోవడం", "వేరు", "కుళ్ళు", "తడి", "నేల"],
+    "answer": "1. వాడిపోయిన ఒక మొక్కను మెల్లగా తీసి వేర్లను శుభ్రమైన నీటిలో కడగండి.\n2. వేర్లు నల్లగా, మెత్తగా కుళ్ళి ఉన్నాయో లేదా పురుగు కొరికిందో చూడండి.\n3. నేల బురదగా ఉంటే నీరు పెట్టడం ఆపి, మురుగు నీరు పోయేలా చేయండి.\n4. పీకిన జబ్బు మొక్కలను నీటి కాలువల్లో వేయకుండా పొలం బయట పారవేయండి.",
+    "safetyNote": "వేరు కుళ్ళు నీటి ద్వారా వ్యాపిస్తుంది. త్వరగా వ్యవసాయ అధికారికి మొక్కను చూపించండి."
+  },
+  {
+    "id": "faq-04-hi",
+    "topicId": "faq-04",
+    "language": "hi",
+    "category": "leaves_pests",
+    "question": "मिट्टी गीली होने के बाद भी पौधे क्यों मुरझा रहे हैं?",
+    "keywords": ["मुरझाना", "जड़", "सड़न", "गीली", "मिट्टी"],
+    "answer": "1. मुरझाए हुए एक पौधे को सावधानी से निकालकर साफ पानी में जड़ें धोएँ।\n2. देखें कि जड़ें काली, नरम या सड़ी हुई तो नहीं हैं या किसी कीड़े ने काटी हैं।\n3. मिट्टी बहुत गीली हो तो सिंचाई रोकें और पानी निकासी ठीक करें।\n4. उखाड़े गए बीमार पौधों को सिंचाई की नाली में न फेंकें, खेत से दूर हटाएँ।",
+    "safetyNote": "जड़ सड़न पानी से फैल सकती है। जल्दी कृषि अधिकारी को नमूना दिखाएँ।"
+  },
+  {
+    "id": "faq-05-en",
+    "topicId": "faq-05",
+    "language": "en",
+    "category": "leaves_pests",
+    "question": "What do brown or black spots on leaves mean?",
+    "keywords": ["brown", "black", "spots", "blight", "rust", "disease", "fungal"],
+    "answer": "1. Spots often appear after humid weather, dew, or crowded planting.\n2. Avoid overhead watering in the late evening so leaves dry quickly.\n3. Remove badly spotted lower leaves carefully to improve airflow.\n4. Take clear photos or a sample to your agriculture office for disease confirmation.",
+    "safetyNote": "Do not guess plant diseases or buy random sprays. Confirm with an expert and follow the product label."
+  },
+  {
+    "id": "faq-05-te",
+    "topicId": "faq-05",
+    "language": "te",
+    "category": "leaves_pests",
+    "question": "ఆకులపై గోధుమ లేదా నల్ల మచ్చలు వస్తే అర్థం ఏమిటి?",
+    "keywords": ["మచ్చలు", "గోధుమ", "నల్ల", "తెగులు", "ఆకులు"],
+    "answer": "1. మంచు, తేమ ఎక్కువగా ఉన్నప్పుడు లేదా మొక్కలు దగ్గరగా ఉన్నప్పుడు ఇలాంటి మచ్చలు వస్తాయి.\n2. సాయంత్రం పైనుండి నీరు చల్లడం మానివేస్తే ఆకులు త్వరగా ఆరుతాయి.\n3. గాలి బాగా ఆడటానికి బాగా పాడైన కింది ఆకులను జాగ్రత్తగా తీసివేయండి.\n4. సరైన నిర్ధారణ కోసం ఆకు ఫోటోను లేదా మచ్చ ఉన్న ఆకును వ్యవసాయ అధికారికి చూపించండి.",
+    "safetyNote": "అందాజాతో మందులు కొనవద్దు. నిపుణుల సలహా తర్వాతే లేబుల్ నియమాల ప్రకారం వాడండి."
+  },
+  {
+    "id": "faq-05-hi",
+    "topicId": "faq-05",
+    "language": "hi",
+    "category": "leaves_pests",
+    "question": "पत्तियों पर भूरे या काले धब्बों का क्या मतलब है?",
+    "keywords": ["भूरे", "काले", "धब्बे", "झुलसा", "रोग", "पत्तियाँ"],
+    "answer": "1. नमी, ओस या घनी बुवाई होने पर अक्सर पत्तियों पर धब्बे आते हैं।\n2. शाम को पौधों के ऊपर से पानी न दें ताकि पत्तियाँ जल्दी सूखें।\n3. हवा लगने के लिए नीचे की बहुत खराब पत्तियों को सावधानी से हटाएँ।\n4. सही पहचान के लिए पत्तियों की फोटो या नमूना कृषि कार्यालय ले जाएँ।",
+    "safetyNote": "अंदाज़ से कोई दवा न खरीदें। विशेषज्ञ से पुष्टि के बाद ही लेबल के अनुसार उपयोग करें।"
+  },
+  {
+    "id": "faq-06-en",
+    "topicId": "faq-06",
+    "language": "en",
+    "category": "leaves_pests",
+    "question": "How often should I walk my field to check for pests?",
+    "keywords": ["scouting", "inspect", "field", "check", "pests", "weekly"],
+    "answer": "1. Walk across your field in a zig-zag path at least once or twice every week.\n2. Check 10 to 15 random plants from different corners, not only the field edge.\n3. Notice both harmful insects and helpful ones like ladybirds and spiders.\n4. Keep simple notes on what stage the crop is in.",
+    "safetyNote": "Helpful insects eat crop pests. Avoid unnecessary spraying when pest numbers are very small."
+  },
+  {
+    "id": "faq-06-te",
+    "topicId": "faq-06",
+    "language": "te",
+    "category": "leaves_pests",
+    "question": "పొలంలో పురుగులను గమనించడానికి ఎన్ని రోజులకొకసారి చూడాలి?",
+    "keywords": ["పరిశీలన", "పురుగులు", "పొలం", "వారానికి"],
+    "answer": "1. వారానికి కనీసం ఒకటి రెండుసార్లు పొలంలో అటూ ఇటూ నడుస్తూ మొక్కలను చూడండి.\n2. గట్టు పక్కనే కాకుండా పొలం మధ్యలో కూడా 10–15 మొక్కలను పరిశీలించండి.\n3. నష్టపరిచే పురుగులతో పాటు మిత్ర పురుగులు (సాలీడు, అక్షింతల పురుగు) ఉన్నాయో చూడండి.\n4. పంట ఏ దశలో ఉందో చిన్న నోట్ రాసుకోండి.",
+    "safetyNote": "మిత్ర పురుగులు చెడు పురుగులను తింటాయి. పురుగులు తక్కువగా ఉన్నప్పుడు అనవసర పిచికారీ చేయకండి."
+  },
+  {
+    "id": "faq-06-hi",
+    "topicId": "faq-06",
+    "language": "hi",
+    "category": "leaves_pests",
+    "question": "फसल में कीटों की जाँच के लिए खेत का निरीक्षण कितनी बार करना चाहिए?",
+    "keywords": ["निरीक्षण", "जाँच", "कीट", "खेत", "सप्ताह"],
+    "answer": "1. सप्ताह में कम से कम 1 से 2 बार खेत में टेढ़े-मेढ़े रास्ते से चलकर फसल देखें।\n2. केवल किनारे पर नहीं, खेत के अलग-अलग हिस्सों में 10 से 15 पौधों की जाँच करें।\n3. नुकसान करने वाले कीड़ों के साथ मित्र कीटों (मकड़ी, लेडीबर्ड) को भी देखें।\n4. फसल की अवस्था के बारे में सरल नोट रखें।",
+    "safetyNote": "मित्र कीट हानिकारक कीड़ों को खाते हैं। बहुत कम कीट होने पर बिना ज़रूरत छिड़काव न करें।"
+  },
+  {
+    "id": "faq-07-en",
+    "topicId": "faq-07",
+    "language": "en",
+    "category": "water_irrigation",
+    "question": "What is the best time of day to water crops?",
+    "keywords": ["irrigation", "watering", "morning", "evening", "time", "evaporation"],
+    "answer": "1. Water early in the morning or late in the evening when temperatures are cooler.\n2. Avoid watering during strong afternoon heat because water dries up quickly.\n3. Morning watering also gives leaves time to dry before night.\n4. Adjust watering frequency when local rain is expected.",
+    "safetyNote": "Wait for cooler hours so plants absorb water smoothly without heat shock."
+  },
+  {
+    "id": "faq-07-te",
+    "topicId": "faq-07",
+    "language": "te",
+    "category": "water_irrigation",
+    "question": "పంటలకు నీరు పెట్టడానికి రోజులో ఏ సమయం మంచిది?",
+    "keywords": ["నీరు", "సమయం", "ఉదయం", "సాయంత్రం", "తడి"],
+    "answer": "1. ఉదయం వేళ లేదా సాయంత్రం ఎండ తగ్గిన తర్వాత నీరు పెట్టడం మంచిది.\n2. మధ్యాహ్నం ఎండలో నీరు పెడితే ఎక్కువ నీరు ఆవిరైపోతుంది.\n3. ఉదయం నీరు పెడితే రాత్రి లోపు ఆకులు పొడిగా ఉంటాయి.\n4. వర్షం సూచన ఉన్నప్పుడు నీరు పెట్టే సమయాన్ని మార్చుకోండి.",
+    "safetyNote": "మధ్యాహ్నపు వేడిలో నీరు పెట్టకుండా చల్లని వేళల్లో మాత్రమే తడి ఇవ్వండి."
+  },
+  {
+    "id": "faq-07-hi",
+    "topicId": "faq-07",
+    "language": "hi",
+    "category": "water_irrigation",
+    "question": "फसलों को पानी देने का सबसे अच्छा समय क्या है?",
+    "keywords": ["सिंचाई", "पानी", "सुबह", "शाम", "समय"],
+    "answer": "1. सुबह जल्दी या शाम को मौसम ठंडा होने पर सिंचाई करें।\n2. तेज़ दोपहर की धूप में सिंचाई से बचें क्योंकि पानी जल्दी भाप बनकर उड़ जाता है।\n3. सुबह पानी देने से रात से पहले पत्तियाँ सूख जाती हैं।\n4. बारिश की संभावना हो तो सिंचाई आगे बढ़ाएँ।",
+    "safetyNote": "तेज़ धूप की जगह ठंडे समय में सिंचाई करने से पौधों पर तनाव नहीं पड़ता।"
+  },
+  {
+    "id": "faq-08-en",
+    "topicId": "faq-08",
+    "language": "en",
+    "category": "water_irrigation",
+    "question": "How can I check if my field actually needs water?",
+    "keywords": ["moisture", "soil", "check", "when", "water", "dry"],
+    "answer": "1. Dig down a few centimeters into the root zone with your hand or a small tool.\n2. Squeeze a handful of soil gently into a ball.\n3. If it holds shape and feels cool and damp, you can wait before watering.\n4. If it crumbles dryly and top leaves droop even in the morning, irrigate soon.",
+    "safetyNote": "Overwatering wastes water and can cause root rot."
+  },
+  {
+    "id": "faq-08-te",
+    "topicId": "faq-08",
+    "language": "te",
+    "category": "water_irrigation",
+    "question": "పొలానికి నిజంగా నీరు అవసరమో లేదో ఎలా తెలుసుకోవాలి?",
+    "keywords": ["తడి", "నేల", "ముద్ద", "నీరు", "పరీక్ష"],
+    "answer": "1. వేర్ల లోతు వరకు కొద్దిగా మట్టిని చేతితో తీయండి.\n2. గుప్పెడు మట్టిని తీసుకుని మెల్లగా ముద్ద చేయండి.\n3. మట్టి ముద్దలా ఉండి చల్లగా తడిగా ఉంటే మరికొద్ది రోజులు ఆగవచ్చు.\n4. మట్టి పొడిగా విరిగిపోతుంటే మరియు ఉదయం కూడా ఆకులు వాడితే త్వరగా నీరు పెట్టండి.",
+    "safetyNote": "అవసరానికి మించి నీరు పెడితే వేరు కుళ్ళు రావచ్చు."
+  },
+  {
+    "id": "faq-08-hi",
+    "topicId": "faq-08",
+    "language": "hi",
+    "category": "water_irrigation",
+    "question": "कैसे जाँचें कि खेत को अभी पानी की ज़रूरत है या नहीं?",
+    "keywords": ["नमी", "मिट्टी", "जाँच", "पानी", "सूखा"],
+    "answer": "1. जड़ के पास थोड़ी गहराई से हाथ या खुरपी से मिट्टी निकालें।\n2. मुट्ठी में मिट्टी लेकर हल्के से दबाएँ।\n3. अगर मिट्टी लड्डू जैसी बंधती है और ठंडी-नम है, तो अभी सिंचाई रोक सकते हैं।\n4. अगर मिट्टी भुरभुरी होकर बिखर जाए और सुबह भी पत्तियाँ झुकें, तो जल्द सिंचाई करें।",
+    "safetyNote": "ज़्यादा पानी देने से पानी बर्बाद होता है और जड़ सड़ सकती है।"
+  },
+  {
+    "id": "faq-09-en",
+    "topicId": "faq-09",
+    "language": "en",
+    "category": "water_irrigation",
+    "question": "What should I do after heavy rain leaves water standing in the field?",
+    "keywords": ["waterlogging", "drainage", "heavy", "rain", "flood", "stagnant"],
+    "answer": "1. Cut small drainage trenches at the lowest edge of the field to let water flow out.\n2. Clear mud or weeds blocking existing outlets right away.\n3. Keep standing water away from pulse, vegetable, and cotton roots.\n4. Wait until the soil firms up before walking with heavy tools or spraying.",
+    "safetyNote": "Do not enter deep stagnant water during thunderstorms or near fallen electric wires."
+  },
+  {
+    "id": "faq-09-te",
+    "topicId": "faq-09",
+    "language": "te",
+    "category": "water_irrigation",
+    "question": "భారీ వర్షం తర్వాత పొలంలో నీరు నిలిచిపోతే ఏం చేయాలి?",
+    "keywords": ["మురుగు", "వర్షం", "నీరు నిలవడం", "కాలువ"],
+    "answer": "1. పొలం లోతట్టు వైపు చిన్న కాలువలు తీసి నిలిచిన నీటిని బయటకు పంపండి.\n2. నీటి ద్వారాలకు అడ్డుగా ఉన్న చెత్తను, మట్టిని వెంటనే తొలగించండి.\n3. పప్పుధాన్యాలు, కూరగాయలు, పత్తి మొక్కల వద్ద నీరు నిలవకుండా చూడండి.\n4. నేల కొద్దిగా ఆరి గట్టిపడే వరకు పొలంలో తిరగకండి.",
+    "safetyNote": "ఉరుముల సమయంలో లేదా తెగిన కరెంట్ తీగల దగ్గర నీటిలో దిగవద్దు."
+  },
+  {
+    "id": "faq-09-hi",
+    "topicId": "faq-09",
+    "language": "hi",
+    "category": "water_irrigation",
+    "question": "तेज़ बारिश के बाद खेत में पानी भर जाए तो क्या करें?",
+    "keywords": ["जलभराव", "निकासी", "बारिश", "पानी भरना"],
+    "answer": "1. खेत के निचले हिस्से में छोटी नालियाँ बनाकर रुका हुआ पानी तुरंत बाहर निकालें।\n2. पानी निकलने के रास्तों में फंसी घास या मिट्टी साफ करें।\n3. दलहन, सब्ज़ियों और कपास की जड़ों के पास पानी न रुकने दें।\n4. मिट्टी थोड़ा सूखने और मजबूत होने के बाद ही खेत में काम करें।",
+    "safetyNote": "बिजली चमकते समय या गिरे हुए बिजली के तारों के पास भरे पानी में न जाएँ।"
+  },
+  {
+    "id": "faq-10-en",
+    "topicId": "faq-10",
+    "language": "en",
+    "category": "water_irrigation",
+    "question": "How can I protect crops when rain is late or water is scarce?",
+    "keywords": ["drought", "dry", "scarce", "save water", "mulch", "dry spell"],
+    "answer": "1. Cover soil between plant rows with dry crop straw or leaves (mulching).\n2. Remove weeds early so they do not steal scarce moisture.\n3. Prioritize watering during flowering and pod or grain setting stages.\n4. Water alternate furrows if water supply is limited.",
+    "safetyNote": "Keep dry mulch slightly away from tender plant stems to prevent rot."
+  },
+  {
+    "id": "faq-10-te",
+    "topicId": "faq-10",
+    "language": "te",
+    "category": "water_irrigation",
+    "question": "వర్షం ఆలస్యమైతే లేదా నీరు తక్కువగా ఉంటే పంటను ఎలా కాపాడాలి?",
+    "keywords": ["బెట్ట", "ఎండ", "నీటి కొరత", "మల్చింగ్"],
+    "answer": "1. మొక్కల వరుసల మధ్య ఎండు గడ్డి లేదా ఆకులు కప్పి (మల్చింగ్) తేమ ఆవిరి కాకుండా చూడండి.\n2. తక్కువగా ఉన్న తేమను కలుపు మొక్కలు లాగేసుకోకుండా వెంటనే కలుపు తీయండి.\n3. పూత, గింజ కట్టే ముఖ్య దశల్లో నీరు అందేలా ప్రాధాన్యత ఇవ్వండి.\n4. నీరు తక్కువగా ఉంటే ఒక వరుస విడిచి ఒక వరుసకు నీరు పెట్టండి.",
+    "safetyNote": "లేత కాండానికి ఆనుకోకుండా కొద్దిగా దూరంగా గడ్డిని పరచండి."
+  },
+  {
+    "id": "faq-10-hi",
+    "topicId": "faq-10",
+    "language": "hi",
+    "category": "water_irrigation",
+    "question": "बारिश देर से हो या पानी की कमी हो तो फसल कैसे बचाएँ?",
+    "keywords": ["सूखा", "पानी की कमी", "मल्चिंग", "नमी बचाना"],
+    "answer": "1. कतारों के बीच सूखी पुआल या पत्तियाँ बिछाकर (मल्चिंग) मिट्टी की नमी बचाएँ।\n2. खरपतवार जल्दी हटाएँ ताकि वे बचा हुआ पानी न सोख लें।\n3. फूल आने और दाने भरने की अवस्था में सिंचाई को प्राथमिकता दें।\n4. पानी कम होने पर एक छोड़कर एक नाली में सिंचाई करें।",
+    "safetyNote": "सड़न से बचाने के लिए मल्च को कोमल तने से थोड़ा दूर रखें।"
+  },
+  {
+    "id": "faq-11-en",
+    "topicId": "faq-11",
+    "language": "en",
+    "category": "water_irrigation",
+    "question": "Why are raised beds or furrows helpful for crops?",
+    "keywords": ["furrow", "raised", "bed", "ridges", "drip", "drainage"],
+    "answer": "1. Furrows guide water evenly near roots instead of flooding the whole field.\n2. Raised beds keep sensitive stems above standing rainwater.\n3. Soil stays loose around roots so plants breathe better.\n4. Weeds are easier to clean along neat rows.",
+    "safetyNote": "Make gentle slopes on beds so heavy rain does not wash away soil."
+  },
+  {
+    "id": "faq-11-te",
+    "topicId": "faq-11",
+    "language": "te",
+    "category": "water_irrigation",
+    "question": "ఎత్తు మడులు లేదా బోదెలు వేసి సాగు చేయడం వల్ల లాభం ఏమిటి?",
+    "keywords": ["బోదెలు", "మడులు", "నీటి సాగు", "వేర్లు"],
+    "answer": "1. పొలమంతా ముంచకుండా వేర్ల దగ్గరికి సమానంగా నీరు అందుతుంది.\n2. ఎక్కువ వర్షం వచ్చినా మొక్కల కాండం నిలిచిన నీటిలో మునగకుండా ఉంటుంది.\n3. వేర్ల చుట్టూ మట్టి గుల్లగా ఉండి మొక్కలు బాగా ఎదుగుతాయి.\n4. వరుసల మధ్య కలుపు తీయడం సులభమవుతుంది.",
+    "safetyNote": "భారీ వర్షానికి మట్టి కొట్టుకుపోకుండా కాస్త వాలు సరిగా ఉండేలా మడులు చేసుకోండి."
+  },
+  {
+    "id": "faq-11-hi",
+    "topicId": "faq-11",
+    "language": "hi",
+    "category": "water_irrigation",
+    "question": "मेड़ या उठी हुई क्यारी (रेज्ड बेड) पर खेती करने के क्या फायदे हैं?",
+    "keywords": ["मेड़", "क्यारी", "नाली", "जल निकासी"],
+    "answer": "1. नालियों से पूरे खेत को भरने के बजाय जड़ों के पास बराबर पानी पहुँचता है।\n2. भारी बारिश में भी पौधों का तना रुके पानी से ऊपर सुरक्षित रहता है।\n3. जड़ों के पास मिट्टी भुरभुरी रहती है और हवा मिलती है।\n4. सीधी कतारों में निराई-गुड़ाई आसान हो जाती है।",
+    "safetyNote": "क्यारियों का ढलान हल्का रखें ताकि तेज़ बारिश में मिट्टी न बहे।"
+  },
+  {
+    "id": "faq-12-en",
+    "topicId": "faq-12",
+    "language": "en",
+    "category": "water_irrigation",
+    "question": "When is irrigation most important in a crop's life?",
+    "keywords": ["critical", "stage", "flowering", "pod", "grain", "germination"],
+    "answer": "1. Right after sowing if the top soil lacks moisture for sprouting.\n2. During active branching or tillering.\n3. At flowering and pod/grain filling, when lack of water cuts yield directly.\n4. Stop heavy watering near harvest so grains dry naturally.",
+    "safetyNote": "Check forecast rain chances before giving pre-harvest water."
+  },
+  {
+    "id": "faq-12-te",
+    "topicId": "faq-12",
+    "language": "te",
+    "category": "water_irrigation",
+    "question": "పంట కాలంలో ఏ దశల్లో నీరు తప్పనిసరిగా అందాలి?",
+    "keywords": ["పూత", "గింజ", "మొలక", "కీలక దశ", "నీరు"],
+    "answer": "1. విత్తిన తర్వాత మొలక ఎత్తడానికి పై మట్టిలో తేమ లేకపోతే తేలికపాటి తడి ఇవ్వాలి.\n2. మొక్కలు పిలకలు లేదా కొమ్మలు వేసే దశలో.\n3. పూత మరియు గింజ లేదా కాయ పట్టే దశలో నీరు లోపిస్తే దిగుబడి తగ్గుతుంది.\n4. కోతకు దగ్గరైనప్పుడు గింజ ఆరడానికి ఎక్కువ నీరు పెట్టడం ఆపాలి.",
+    "safetyNote": "కోతకు ముందు నీరు పెట్టే ముందు వాతావరణంలో వర్షం అవకాశం ఉందో చూడండి."
+  },
+  {
+    "id": "faq-12-hi",
+    "topicId": "faq-12",
+    "language": "hi",
+    "category": "water_irrigation",
+    "question": "फसल की किस अवस्था में सिंचाई सबसे ज़्यादा ज़रूरी होती है?",
+    "keywords": ["फूल", "दाना", "अंकुरण", "महत्वपूर्ण अवस्था"],
+    "answer": "1. बुवाई के तुरंत बाद यदि ऊपरी मिट्टी में अंकुरण लायक नमी न हो।\n2. कल्ले फूटने या शाखाएँ निकलने के समय।\n3. फूल आने और दाने/फली भरते समय पानी की कमी से उपज घटती है।\n4. कटाई के नजदीक सिंचाई रोक दें ताकि दाने प्राकृतिक रूप से सूखें।",
+    "safetyNote": "कटाई से पहले सिंचाई करने से पहले मौसम में बारिश का पूर्वानुमान जरूर देखें।"
+  },
+  {
+    "id": "faq-13-en",
+    "topicId": "faq-13",
+    "language": "en",
+    "category": "soil_nutrients",
+    "question": "How can I improve red or sandy soil that loses water quickly?",
+    "keywords": ["red soil", "sandy", "compost", "organic", "water holding"],
+    "answer": "1. Mix well-rotted compost or farmyard manure into the soil before sowing.\n2. Grow a green manure crop once a year and plough it back before flowering.\n3. Use crop straw mulching between rows to slow down drying.\n4. Water lightly and more evenly rather than flooding.",
+    "safetyNote": "Always use well-decomposed compost rather than raw fresh dung."
+  },
+  {
+    "id": "faq-13-te",
+    "topicId": "faq-13",
+    "language": "te",
+    "category": "soil_nutrients",
+    "question": "నీటిని త్వరగా కోల్పోయే ఎర్ర నేల లేదా ఇసుక నేలను ఎలా మెరుగుపరచాలి?",
+    "keywords": ["ఎర్ర నేల", "ఇసుక", "కంపోస్ట్", "పశువుల ఎరువు", "తేమ"],
+    "answer": "1. విత్తే ముందు బాగా మాగిన పశువుల ఎరువు లేదా కంపోస్ట్ మట్టిలో కలపండి.\n2. ఏడాదికి ఒకసారి పచ్చిరొట్ట పంట వేసి పూత దశలో మట్టిలో కలియదున్నండి.\n3. వరుసల మధ్య ఎండు గడ్డితో మల్చింగ్ చేసి నేల ఆరిపోకుండా చూడండి.\n4. ఒకేసారి ఎక్కువ నీరు వదలకుండా తగినంతగా సమానంగా పెట్టండి.",
+    "safetyNote": "పచ్చి పేడ కాకుండా బాగా కుళ్ళిన ఎరువునే పొలంలో వాడండి."
+  },
+  {
+    "id": "faq-13-hi",
+    "topicId": "faq-13",
+    "language": "hi",
+    "category": "soil_nutrients",
+    "question": "जल्दी सूखने वाली लाल या रेतीली मिट्टी को कैसे सुधारें?",
+    "keywords": ["लाल मिट्टी", "रेतीली", "खाद", "गोबर", "नमी"],
+    "answer": "1. बुवाई से पहले अच्छी तरह सड़ी गोबर की खाद या कम्पोस्ट मिट्टी में मिलाएँ।\n2. साल में एक बार हरी खाद की फसल उगाकर फूल आने से पहले मिट्टी में जोत दें।\n3. नमी रोकने के लिए कतारों के बीच सूखी घास या पुआल बिछाएँ।\n4. एक साथ ज़्यादा पानी देने की जगह हल्की और बराबर सिंचाई करें।",
+    "safetyNote": "ताज़े कच्चे गोबर के बजाय हमेशा अच्छी तरह सड़ी हुई खाद का उपयोग करें।"
+  },
+  {
+    "id": "faq-14-en",
+    "topicId": "faq-14",
+    "language": "en",
+    "category": "soil_nutrients",
+    "question": "How should I manage heavy black cotton or clay soil?",
+    "keywords": ["black soil", "clay", "drainage", "cracks", "hard", "organic"],
+    "answer": "1. Avoid working the soil when it is sticky and wet, as it forms hard clods.\n2. Add organic compost every season to make the clay looser.\n3. Prepare drainage furrows before monsoon rains begin.\n4. Avoid leaving deep water standing in low patches.",
+    "safetyNote": "Plough when soil has moderate moisture and crumbles cleanly."
+  },
+  {
+    "id": "faq-14-te",
+    "topicId": "faq-14",
+    "language": "te",
+    "category": "soil_nutrients",
+    "question": "బరువైన నల్ల రేగడి లేదా బంకమట్టి నేలను ఎలా నిర్వహించాలి?",
+    "keywords": ["నల్ల రేగడి", "బంకమట్టి", "మురుగు", "దుక్కులు"],
+    "answer": "1. నేల మరీ బురదగా ఉన్నప్పుడు దున్నకండి, దీనివల్ల గట్టి పెడ్డలు కడతాయి.\n2. మట్టి గుల్లగా మారడానికి ప్రతి సీజన్‌లో సేంద్రీయ ఎరువు లేదా కంపోస్ట్ వేయండి.\n3. వర్షాలు మొదలయ్యే ముందే మురుగు నీటి కాలువలు సిద్ధం చేసుకోండి.\n4. పల్లపు ప్రాంతాల్లో నీరు ఎక్కువసేపు నిలవకుండా చూడండి.",
+    "safetyNote": "మట్టి పొడిగా మరీ గట్టిగా కాకుండా తగిన పదును ఉన్నప్పుడే దుక్కి చేయండి."
+  },
+  {
+    "id": "faq-14-hi",
+    "topicId": "faq-14",
+    "language": "hi",
+    "category": "soil_nutrients",
+    "question": "भारी काली या चिकनी मिट्टी की देखभाल कैसे करें?",
+    "keywords": ["काली मिट्टी", "चिकनी", "ढेलें", "जल निकासी"],
+    "answer": "1. बहुत गीली और चिपचिपी मिट्टी में जुताई न करें, वरना सख्त ढेलें बन जाते हैं।\n2. मिट्टी को भुरभुरा बनाने के लिए हर मौसम में जैविक खाद या कम्पोस्ट मिलाएँ।\n3. मानसून से पहले खेत में पानी निकासी की नालियाँ बना लें।\n4. निचले हिस्सों में पानी जमा न होने दें।",
+    "safetyNote": "सही नमी (ओट) आने पर ही जुताई करें ताकि मिट्टी आसानी से भुरभुरी हो।"
+  },
+  {
+    "id": "faq-15-en",
+    "topicId": "faq-15",
+    "language": "en",
+    "category": "soil_nutrients",
+    "question": "How do I make good compost on my farm?",
+    "keywords": ["compost", "manure", "waste", "straw", "organic", "pit"],
+    "answer": "1. Collect clean crop residues, dry leaves, kitchen greens, and cow dung in a shaded pit or heap.\n2. Layer dry plant waste and moist dung/greens alternately.\n3. Keep the heap moist like a wrung sponge, not flooded.\n4. Turn the pile once every 3 to 4 weeks until it turns dark, earthy, and cool.",
+    "safetyNote": "Do not put plastic, glass, or badly diseased stems into your compost pit."
+  },
+  {
+    "id": "faq-15-te",
+    "topicId": "faq-15",
+    "language": "te",
+    "category": "soil_nutrients",
+    "question": "పొలంలోనే మంచి కంపోస్ట్ ఎరువు ఎలా తయారు చేయాలి?",
+    "keywords": ["కంపోస్ట్", "సేంద్రీయ", "పేడ", "చెత్త", "గుంట"],
+    "answer": "1. నీడ ఉన్న చోట గుంట లేదా కుప్పలో పొలం వ్యర్థాలు, ఎండు ఆకులు, పేడ సేకరించండి.\n2. ఎండు గడ్డి మరియు తడి పేడ/ఆకులను పొరలు పొరలుగా వేయండి.\n3. కుప్పలో నీరు నిలవకుండా తేమగా ఉండేలా కొద్దిగా నీరు చల్లండి.\n4. ప్రతి 3–4 వారాలకు ఒకసారి తిరగవేయండి; నల్లగా, చల్లగా మారిన తర్వాత వాడండి.",
+    "safetyNote": "కంపోస్ట్ గుంటలో ప్లాస్టిక్, గాజు లేదా తీవ్ర తెగులు సోకిన మొక్కలు వేయవద్దు."
+  },
+  {
+    "id": "faq-15-hi",
+    "topicId": "faq-15",
+    "language": "hi",
+    "category": "soil_nutrients",
+    "question": "खेत पर अच्छी कम्पोस्ट खाद कैसे बनाएँ?",
+    "keywords": ["कम्पोस्ट", "जैविक खाद", "गोबर", "फसल अवशेष"],
+    "answer": "1. छाया वाली जगह में गड्ढे या ढेर में फसल अवशेष, सूखी पत्तियाँ और गोबर इकट्ठा करें।\n2. सूखी सामग्री और गीले गोबर/हरी पत्तियों की बारी-बारी से परतें लगाएँ।\n3. ढेर को हल्का नम रखें, बहुत ज़्यादा पानी न भरें।\n4. हर 3 से 4 सप्ताह में पलटते रहें जब तक खाद काली, भुरभुरी और ठंडी न हो जाए।",
+    "safetyNote": "कम्पोस्ट गड्ढे में प्लास्टिक, काँच या बहुत बीमार पौधे न डालें।"
+  },
+  {
+    "id": "faq-16-en",
+    "topicId": "faq-16",
+    "language": "en",
+    "category": "soil_nutrients",
+    "question": "What is green manure and how does it help my soil?",
+    "keywords": ["green manure", "dhaincha", "sunhemp", "fertility", "organic"],
+    "answer": "1. Fast-growing leafy plants are sown before the main crop using early rain or light irrigation.\n2. Before they set hard stems or seeds, they are ploughed down into moist soil.\n3. As they rot, they feed natural nitrogen and organic matter to the next crop.\n4. Soil becomes softer and holds water better.",
+    "safetyNote": "Allow enough time after turning in green manure so plant bits rot before main sowing."
+  },
+  {
+    "id": "faq-16-te",
+    "topicId": "faq-16",
+    "language": "te",
+    "category": "soil_nutrients",
+    "question": "పచ్చిరొట్ట ఎరువు అంటే ఏమిటి? అది నేలకు ఎలా ఉపయోగపడుతుంది?",
+    "keywords": ["పచ్చిరొట్ట", "సారం", "జీలుగ", "జనుము", "నేల"],
+    "answer": "1. ప్రధాన పంటకు ముందు తొలకరి వానలతో వేగంగా పెరిగే పచ్చిరొట్ట పైర్లు వేస్తారు.\n2. కాండం ముదిరే లోపు, పూత దశలో వాటిని తడి నేలలో కలియదున్నుతారు.\n3. అవి మట్టిలో కుళ్ళి సహజ పోషకాలను మరియు జీవ పదార్థాన్ని అందిస్తాయి.\n4. దీనివల్ల నేల మృదువుగా మారి తేమను బాగా నిలుపుకుంటుంది.",
+    "safetyNote": "పచ్చిరొట్ట కలియదున్నిన తర్వాత అది పూర్తిగా కుళ్ళడానికి తగిన సమయం ఇచ్చి ప్రధాన పంట విత్తండి."
+  },
+  {
+    "id": "faq-16-hi",
+    "topicId": "faq-16",
+    "language": "hi",
+    "category": "soil_nutrients",
+    "question": "हरी खाद क्या है और यह मिट्टी को कैसे फायदा पहुँचाती है?",
+    "keywords": ["हरी खाद", "ढैंचा", "सनई", "उर्वरता"],
+    "answer": "1. मुख्य फसल से पहले शुरुआती बारिश में तेजी से बढ़ने वाली पत्तेदार फसल बोई जाती है।\n2. तना सख्त होने या बीज बनने से पहले इसे नम मिट्टी में जोत दिया जाता है।\n3. सड़ने पर यह अगली फसल को प्राकृतिक नाइट्रोजन और जैविक तत्व देती है।\n4. मिट्टी नरम होती है और पानी ज़्यादा देर तक रोकती है।",
+    "safetyNote": "हरी खाद जोतने के बाद उसे ठीक से सड़ने का समय देकर ही मुख्य बुवाई करें।"
+  },
+  {
+    "id": "faq-17-en",
+    "topicId": "faq-17",
+    "language": "en",
+    "category": "soil_nutrients",
+    "question": "Why should I test my farm soil before the cropping season?",
+    "keywords": ["soil test", "health card", "ph", "nutrients", "sample"],
+    "answer": "1. A soil test shows which nutrients are already enough and which are low.\n2. Collect small scoops from 6 to 8 spots in a clean bucket, mix well, and take one sample.\n3. Avoid sampling right near trees, bunds, or fresh manure heaps.\n4. Show your soil health card to your local agriculture officer for crop-wise guidance.",
+    "safetyNote": "Soil testing saves money and avoids putting unnecessary fertilizer in your field."
+  },
+  {
+    "id": "faq-17-te",
+    "topicId": "faq-17",
+    "language": "te",
+    "category": "soil_nutrients",
+    "question": "పంట కాలానికి ముందు భూసార పరీక్ష ఎందుకు చేయించుకోవాలి?",
+    "keywords": ["భూసార పరీక్ష", "మట్టి", "నమూనా", "పోషకాలు"],
+    "answer": "1. నేలలో ఏ పోషకాలు తగినంత ఉన్నాయి మరియు ఏవి తక్కువగా ఉన్నాయో పరీక్ష ద్వారా తెలుస్తుంది.\n2. పొలంలోని 6–8 చోట్ల నుండి శుభ్రమైన బకెట్లో మట్టిని సేకరించి కలిపి నమూనా తీసుకోండి.\n3. గట్ల పక్కన, చెట్ల కింద లేదా ఎరువు కుప్పల దగ్గర మట్టి తీసుకోవద్దు.\n4. ఫలితాలను స్థానిక వ్యవసాయ అధికారికి చూపించి సరైన పంట సలహా పొందండి.",
+    "safetyNote": "భూసార పరీక్ష వల్ల ఖర్చు తగ్గుతుంది మరియు అనవసర ఎరువుల వాడకం ఆగుతుంది."
+  },
+  {
+    "id": "faq-17-hi",
+    "topicId": "faq-17",
+    "language": "hi",
+    "category": "soil_nutrients",
+    "question": "बुवाई के मौसम से पहले मिट्टी की जाँच क्यों करानी चाहिए?",
+    "keywords": ["मिट्टी जाँच", "मृदा स्वास्थ्य", "नमूना", "पोषक"],
+    "answer": "1. मिट्टी जाँच से पता चलता है कि खेत में कौन से पोषक तत्व पर्याप्त हैं और कौन से कम हैं।\n2. खेत के 6 से 8 स्थानों से साफ बाल्टी में मिट्टी लेकर मिलाएँ और एक नमूना दें।\n3. मेड़, पेड़ के नीचे या खाद के ढेर के पास से नमूना न लें।\n4. रिपोर्ट नजदीकी कृषि अधिकारी को दिखाकर फसल अनुसार सलाह लें।",
+    "safetyNote": "मिट्टी जाँच से पैसा बचता है और बिना ज़रूरत खाद डालने से बचाव होता है।"
+  },
+  {
+    "id": "faq-18-en",
+    "topicId": "faq-18",
+    "language": "en",
+    "category": "soil_nutrients",
+    "question": "What are safe general habits for feeding crops?",
+    "keywords": ["fertilizer", "nutrients", "feeding", "split", "soil", "balanced"],
+    "answer": "1. Combine organic compost with any recommended plant nutrition.\n2. Apply nutrients near the active root zone in moist soil, not on dry cracked ground.\n3. Avoid feeding heavy amounts right before heavy rain, or it washes out.\n4. Ask your local agriculture officer for exact crop-stage guidance.",
+    "safetyNote": "Never follow guesswork quantities; confirm exact fertilizer plans with your local KVK/RBK office."
+  },
+  {
+    "id": "faq-18-te",
+    "topicId": "faq-18",
+    "language": "te",
+    "category": "soil_nutrients",
+    "question": "పంటలకు పోషకాలు అందించేటప్పుడు పాటించాల్సిన సురక్షిత పద్ధతులు ఏమిటి?",
+    "keywords": ["ఎరువులు", "పోషకాలు", "పద్ధతులు", "తేమ"],
+    "answer": "1. సేంద్రీయ కంపోస్ట్‌తో పాటు సిఫార్సు చేసిన పోషకాలను కలిపి వాడండి.\n2. పొడి నేలపై కాకుండా తడి ఉన్నప్పుడు వేర్ల దగ్గర పోషకాలు వేయండి.\n3. భారీ వర్షానికి ముందు ఎక్కువ మోతాదులో వేయకండి, నీటితో కొట్టుకుపోతాయి.\n4. పంట దశను బట్టి ఖచ్చితమైన సలహా కోసం వ్యవసాయ అధికారిని అడగండి.",
+    "safetyNote": "అందాజాతో ఎరువుల పరిమాణం వేయవద్దు; స్థానిక వ్యవసాయ కేంద్రంలో నిర్ధారించుకోండి."
+  },
+  {
+    "id": "faq-18-hi",
+    "topicId": "faq-18",
+    "language": "hi",
+    "category": "soil_nutrients",
+    "question": "फसल को पोषण देते समय कौन सी सुरक्षित आदतें अपनानी चाहिए?",
+    "keywords": ["खाद", "पोषण", "मिट्टी", "संतुलित"],
+    "answer": "1. जैविक कम्पोस्ट के साथ ही अनुशंसित पोषक तत्वों का उपयोग करें।\n2. सूखी फटी जमीन की जगह हल्की नमी वाली मिट्टी में जड़ों के पास खाद दें।\n3. भारी बारिश से ठीक पहले ज़्यादा खाद न डालें वरना बह जाएगी।\n4. सही मात्रा और समय के लिए कृषि अधिकारी से पूछें।",
+    "safetyNote": "अंदाज़ से कोई मात्रा तय न करें; हमेशा स्थानीय कृषि केंद्र से सही सलाह लें।"
+  },
+  {
+    "id": "faq-19-en",
+    "topicId": "faq-19",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "Why should I change crops next season instead of repeating the same crop?",
+    "keywords": ["rotation", "change crop", "pulses", "pests", "soil"],
+    "answer": "1. Growing the same crop repeatedly lets the same pests and diseases stay in the soil.\n2. Rotating cereals (like paddy or maize) with pulses helps build natural soil fertility.\n3. Different crops have roots at different depths, keeping soil balanced.\n4. It often reduces weed problems naturally.",
+    "safetyNote": "Ask your local agriculture center which rotational crops suit your soil and water supply."
+  },
+  {
+    "id": "faq-19-te",
+    "topicId": "faq-19",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "ఒకే పంటను మళ్ళీ మళ్ళీ వేయకుండా పంట మార్పిడి ఎందుకు చేయాలి?",
+    "keywords": ["పంట మార్పిడి", "పప్పుధాన్యాలు", "తెగుళ్ళు", "భూమి"],
+    "answer": "1. ఒకే పంటను వరుసగా వేస్తే అదే పురుగులు మరియు తెగుళ్ళు మట్టిలో ఉండిపోతాయి.\n2. వరి లేదా మొక్కజొన్న తర్వాత పప్పుధాన్యాలు వేస్తే నేల సారం సహజంగా పెరుగుతుంది.\n3. వేర్వేరు పంటల వేర్లు వేర్వేరు లోతులకు వెళ్ళి నేలను సమతుల్యంగా ఉంచుతాయి.\n4. కలుపు సమస్య కూడా సహజంగా తగ్గుతుంది.",
+    "safetyNote": "మీ నేలకు, నీటి వసతికి సరిపోయే మార్పిడి పంటల గురించి వ్యవసాయ కేంద్రంలో అడగండి."
+  },
+  {
+    "id": "faq-19-hi",
+    "topicId": "faq-19",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "हर मौसम एक ही फसल उगाने के बजाय फसल चक्र क्यों अपनाएँ?",
+    "keywords": ["फसल चक्र", "बदलाव", "दलहन", "कीट"],
+    "answer": "1. बार-बार एक ही फसल उगाने से वही कीट और रोग मिट्टी में बने रहते हैं।\n2. धान या मक्का के बाद दलहन उगाने से मिट्टी की उर्वरता प्राकृतिक रूप से बढ़ती है।\n3. अलग-अलग जड़ों की गहराई से मिट्टी का संतुलन बना रहता है।\n4. इससे खरपतवार की समस्या भी कम होती है।",
+    "safetyNote": "अपनी मिट्टी और पानी के हिसाब से सही फसल चुनने के लिए कृषि अधिकारी से पूछें।"
+  },
+  {
+    "id": "faq-20-en",
+    "topicId": "faq-20",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How should I prepare the field before sowing seeds?",
+    "keywords": ["seedbed", "plough", "level", "preparation", "sowing"],
+    "answer": "1. Remove old stalks and weeds neatly before ploughing.\n2. Give a light ploughing and break big clods so seeds touch soil well.\n3. Level the field gently so irrigation water spreads evenly without puddles.\n4. Mix compost well during final land preparation.",
+    "safetyNote": "Avoid burning crop residues; turn them into compost or mulch instead."
+  },
+  {
+    "id": "faq-20-te",
+    "topicId": "faq-20",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "విత్తనాలు విత్తే ముందు పొలాన్ని ఎలా సిద్ధం చేయాలి?",
+    "keywords": ["దుక్కి", "పొలం తయారీ", "సమతలం", "విత్తడం"],
+    "answer": "1. దున్నే ముందు పాత కొయ్యకాలు, కలుపు మొక్కలను శుభ్రంగా తీయండి.\n2. విత్తనాలు మట్టికి బాగా తగిలేలా పెద్ద మట్టి పెడ్డలను చితక్కొట్టి మృదువుగా చేయండి.\n3. గుంతలు లేకుండా పొలాన్ని సమతలం చేస్తే నీరు సమానంగా పారుతుంది.\n4. చివరి దుక్కిలో కంపోస్ట్ ఎరువును బాగా కలపండి.",
+    "safetyNote": "పంట వ్యర్థాలను తగలబెట్టవద్దు; వాటిని కంపోస్ట్ లేదా మల్చింగ్‌కు వాడండి."
+  },
+  {
+    "id": "faq-20-hi",
+    "topicId": "faq-20",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "बीज बोने से पहले खेत की तैयारी कैसे करें?",
+    "keywords": ["खेत की तैयारी", "जुताई", "समतल", "बुवाई"],
+    "answer": "1. जुताई से पहले पुराने डंठल और खरपतवार हटा दें।\n2. बड़े ढेलों को तोड़कर मिट्टी भुरभुरी बनाएँ ताकि बीज मिट्टी से अच्छी तरह जुड़ें।\n3. खेत को समतल करें ताकि पानी बराबर फैले और गड्ढों में न भरे।\n4. आखिरी जुताई में कम्पोस्ट खाद अच्छी तरह मिलाएँ।",
+    "safetyNote": "फसल अवशेष (पराली) न जलाएँ; इससे कम्पोस्ट या मल्च बनाएँ।"
+  },
+  {
+    "id": "faq-21-en",
+    "topicId": "faq-21",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How can I check if my saved seeds will sprout well?",
+    "keywords": ["seed", "germination", "test", "sprout", "quality"],
+    "answer": "1. Count 100 clean seeds and place them evenly on a damp cotton cloth or paper.\n2. Roll it loosely and keep it warm and damp (not soaked) for 4 to 7 days.\n3. Count how many healthy shoots appear.\n4. If fewer than 75–80 seeds sprout, obtain fresh certified seed before sowing.",
+    "safetyNote": "Always store certified seed bags in a cool, dry place off the floor."
+  },
+  {
+    "id": "faq-21-te",
+    "topicId": "faq-21",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "నా దగ్గర ఉన్న విత్తనాలు బాగా మొలకెత్తుతాయో లేదో ఎలా పరీక్షించాలి?",
+    "keywords": ["విత్తన", "మొలక", "పరీక్ష", "నాణ్యత"],
+    "answer": "1. శుభ్రమైన 100 విత్తనాలను లెక్కించి తడి నూలు గుడ్డపై వరుసగా పరచండి.\n2. గుడ్డను మెల్లగా చుట్టి 4 నుండి 7 రోజులు తేమగా ఉంచండి (నీటిలో ముంచవద్దు).\n3. ఎన్ని ఆరోగ్యకరమైన మొలకలు వచ్చాయో లెక్కించండి.\n4. 75–80 కంటే తక్కువ మొలకలు వస్తే, విత్తే ముందు కొత్త సర్టిఫైడ్ విత్తనాలు తీసుకోండి.",
+    "safetyNote": "విత్తన సంచులను ఎప్పుడూ చల్లని, పొడిగా ఉండే చోట నేలకు తాకకుండా ఉంచండి."
+  },
+  {
+    "id": "faq-21-hi",
+    "topicId": "faq-21",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "कैसे जाँचें कि घर का बीज अच्छी तरह उगेगा या नहीं?",
+    "keywords": ["बीज", "अंकुरण", "जाँच", "गुणवत्ता"],
+    "answer": "1. 100 साफ बीज गिनकर गीले सूती कपड़े या कागज़ पर फैलाएँ।\n2. इसे हल्का मोड़कर 4 से 7 दिन नम और हवादार जगह रखें (पानी में न डुबोएँ)।\n3. गिनें कि कितने स्वस्थ अंकुर निकले।\n4. यदि 75–80 से कम बीज उगें, तो बुवाई से पहले नया प्रमाणित बीज लें।",
+    "safetyNote": "बीज के बोरों को हमेशा ठंडी और सूखी जगह पर जमीन से ऊपर रखें।"
+  },
+  {
+    "id": "faq-22-en",
+    "topicId": "faq-22",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "What basic rules should I follow for seed treatment?",
+    "keywords": ["seed treatment", "gloves", "sowing", "protect"],
+    "answer": "1. Check seed bags first—many certified seeds already come pre-treated.\n2. If untreated, ask your local agriculture officer whether treatment is needed for your area.\n3. Wear gloves when handling treated seeds and wash hands with soap afterward.\n4. Never feed leftover treated seeds to animals or birds.",
+    "safetyNote": "Never invent seed treatment mixes. Ask a licensed agri dealer or RBK/KVK officer and follow the packet label."
+  },
+  {
+    "id": "faq-22-te",
+    "topicId": "faq-22",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "విత్తన శుద్ధి చేసేటప్పుడు పాటించాల్సిన ప్రాథమిక నియమాలు ఏమిటి?",
+    "keywords": ["విత్తన శుద్ధి", "భద్రత", "విత్తనాలు"],
+    "answer": "1. ముందుగా విత్తన ప్యాకెట్ చూడండి—చాలా సర్టిఫైడ్ విత్తనాలు ఇప్పటికే శుద్ధి చేసి వస్తాయి.\n2. శుద్ధి చేయకపోతే, మీ ప్రాంతానికి ఏం అవసరమో వ్యవసాయ అధికారిని అడగండి.\n3. శుద్ధి చేసిన విత్తనాలను తాకేటప్పుడు గ్లౌవులు వేసుకుని తర్వాత సబ్బుతో చేతులు కడగండి.\n4. మిగిలిన శుద్ధి చేసిన విత్తనాలను పశువులకు లేదా పక్షులకు వేయవద్దు.",
+    "safetyNote": "సొంతంగా మందులు కలపకండి. వ్యవసాయ అధికారిని అడిగి ప్యాకెట్ నియమాలు పాటించండి."
+  },
+  {
+    "id": "faq-22-hi",
+    "topicId": "faq-22",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "बीज उपचार के समय कौन सी बुनियादी सावधानियाँ रखनी चाहिए?",
+    "keywords": ["बीज उपचार", "दस्ताने", "सावधानी", "बुवाई"],
+    "answer": "1. पहले पैकेट देखें—कई प्रमाणित बीज पहले से उपचारित आते हैं।\n2. यदि नहीं हैं, तो कृषि अधिकारी से पूछें कि आपके क्षेत्र में किस उपचार की ज़रूरत है।\n3. उपचारित बीज छूते समय दस्ताने पहनें और बाद में साबुन से हाथ धोएँ।\n4. बचे हुए उपचारित बीज पशुओं या पक्षियों को न खिलाएँ।",
+    "safetyNote": "खुद से कोई घोल न बनाएँ। कृषि अधिकारी या लाइसेंस वाले विक्रेता के निर्देश और पैकेट लेबल का पालन करें।"
+  },
+  {
+    "id": "faq-23-en",
+    "topicId": "faq-23",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How does mulching help vegetables and field crops?",
+    "keywords": ["mulch", "mulching", "straw", "weeds", "moisture"],
+    "answer": "1. Spreading clean dry straw or dry leaves between crop rows shades the soil.\n2. It slows down water evaporation during hot days.\n3. It blocks sunlight from weeds so fewer weeds sprout.\n4. It protects topsoil from heavy rain splash.",
+    "safetyNote": "Do not use weed stalks with ripe seeds for mulch, or new weeds will grow."
+  },
+  {
+    "id": "faq-23-te",
+    "topicId": "faq-23",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "మల్చింగ్ (నేలపై గడ్డి కప్పడం) పంటలకు ఎలా సహాయపడుతుంది?",
+    "keywords": ["మల్చింగ్", "గడ్డి", "కలుపు", "తేమ"],
+    "answer": "1. వరుసల మధ్య ఎండు గడ్డి లేదా ఆకులు పరచడం వల్ల నేలకు నీడ ఉంటుంది.\n2. ఎండ రోజుల్లో మట్టిలోని తేమ త్వరగా ఆవిరైపోకుండా ఆపుతుంది.\n3. ఎండ తగలకపోవడంతో కలుపు మొక్కలు తక్కువగా మొలుస్తాయి.\n4. భారీ వర్షం పడినప్పుడు పై మట్టి కొట్టుకుపోకుండా కాపాడుతుంది.",
+    "safetyNote": "విత్తనాలు ఉన్న కలుపు మొక్కలను మల్చింగ్‌కు వాడవద్దు, లేకపోతే మళ్ళీ కలుపు మొలుస్తుంది."
+  },
+  {
+    "id": "faq-23-hi",
+    "topicId": "faq-23",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "मल्चिंग (पुआल या पत्तियाँ बिछाना) फसलों के लिए कैसे मददगार है?",
+    "keywords": ["मल्चिंग", "पुआल", "खरपतवार", "नमी"],
+    "answer": "1. कतारों के बीच सूखी पुआल या पत्तियाँ बिछाने से मिट्टी को छाया मिलती है।\n2. गर्मी में पानी भाप बनकर जल्दी नहीं उड़ता।\n3. धूप रुकने से खरपतवार कम उगते हैं।\n4. तेज़ बारिश की मार से ऊपरी मिट्टी सुरक्षित रहती है।",
+    "safetyNote": "पके बीजों वाले खरपतवार मल्चिंग में न डालें, वरना नए खरपतवार उग आएंगे।"
+  },
+  {
+    "id": "faq-24-en",
+    "topicId": "faq-24",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How can I protect crops during extreme summer heat?",
+    "keywords": ["heat", "summer", "hot", "stress", "sunburn", "temperature"],
+    "answer": "1. Irrigate early in the morning or after sunset so soil stays cool.\n2. Keep straw mulch on the ground around young plants and vegetables.\n3. Avoid spraying or disturbing roots during peak afternoon heat.\n4. Use simple shade nets for delicate nursery seedlings if heat exceeds 40°C.",
+    "safetyNote": "Work in fields during cooler hours and drink clean water regularly to protect your own health too."
+  },
+  {
+    "id": "faq-24-te",
+    "topicId": "faq-24",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "విపరీతమైన వేసవి ఎండ నుండి పంటలను ఎలా కాపాడుకోవాలి?",
+    "keywords": ["ఎండ", "వేసవి", "ఉష్ణోగ్రత", "వేడి"],
+    "answer": "1. నేల చల్లగా ఉండటానికి ఉదయం వేళ లేదా సూర్యాస్తమయం తర్వాత నీరు పెట్టండి.\n2. లేత మొక్కలు, కూరగాయల చుట్టూ గడ్డి మల్చింగ్ వేయండి.\n3. మిట్ట మధ్యాహ్నం ఎండలో మందు కొట్టడం లేదా కలుపు తీయడం వంటివి చేయకండి.\n4. నర్సరీ మొక్కల కోసం ఎండ ఎక్కువగా ఉంటే నీడ వల (షేడ్ నెట్) వాడండి.",
+    "safetyNote": "రైతులు కూడా చల్లని వేళల్లోనే పని చేస్తూ తగినంత మంచి నీరు తాగాలి."
+  },
+  {
+    "id": "faq-24-hi",
+    "topicId": "faq-24",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "तेज़ गर्मी और लू से फसलों को कैसे बचाएँ?",
+    "keywords": ["गर्मी", "लू", "तापमान", "धूप"],
+    "answer": "1. मिट्टी को ठंडा रखने के लिए सुबह जल्दी या सूर्यास्त के बाद सिंचाई करें।\n2. छोटे पौधों और सब्ज़ियों के चारों ओर पुआल की मल्च बिछाएँ।\n3. दोपहर की तेज़ गर्मी में छिड़काव या जड़ों के पास काम न करें।\n4. नर्सरी के कोमल पौधों के ऊपर छाया जाली लगा सकते हैं।",
+    "safetyNote": "अपनी सेहत के लिए भी ठंडे समय में काम करें और पर्याप्त साफ पानी पिएँ।"
+  },
+  {
+    "id": "faq-25-en",
+    "topicId": "faq-25",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "When is the best time to remove weeds from my crop?",
+    "keywords": ["weeds", "weeding", "remove", "intercrop", "early"],
+    "answer": "1. Remove weeds in the first 3 to 5 weeks after sowing while roots are small.\n2. Early weeding stops weeds from stealing water, sunlight, and nutrients.\n3. Pull weeds before they produce flowers and drop new seeds.\n4. Light shallow hoeing after light rain or irrigation works well.",
+    "safetyNote": "Always ask your local agriculture officer before considering any chemical weed control."
+  },
+  {
+    "id": "faq-25-te",
+    "topicId": "faq-25",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "పొలంలో కలుపు తీయడానికి సరైన సమయం ఏది?",
+    "keywords": ["కలుపు", "మొక్కలు", "తీయడం", "తొలిదశ"],
+    "answer": "1. విత్తిన మొదటి 3 నుండి 5 వారాలలో కలుపు చిన్నగా ఉన్నప్పుడే తీసివేయండి.\n2. తొలిదశలో కలుపు తీస్తే నీరు, పోషకాలు పంటకే అందుతాయి.\n3. కలుపు మొక్కలు పూతకు వచ్చి విత్తనాలు రాల్చక ముందే తొలగించండి.\n4. తేలికపాటి వర్షం లేదా తడి తర్వాత గొర్రు/కలుపు పనిముట్లతో తీయడం సులభం.",
+    "safetyNote": "కలుపు మందుల గురించి ఆలోచించే ముందు తప్పకుండా వ్యవసాయ అధికారి సలహా తీసుకోండి."
+  },
+  {
+    "id": "faq-25-hi",
+    "topicId": "faq-25",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "खेत से खरपतवार (घास) निकालने का सबसे सही समय क्या है?",
+    "keywords": ["खरपतवार", "निराई", "घास", "गुड़ाई"],
+    "answer": "1. बुवाई के पहले 3 से 5 सप्ताह में जब घास छोटी हो, तभी निकाल दें।\n2. समय पर निराई करने से पानी, धूप और पोषण फसल को मिलता है।\n3. खरपतवार में फूल और बीज बनने से पहले ही उन्हें हटा दें।\n4. हल्की बारिश या सिंचाई के बाद गुड़ाई करना आसान होता है।",
+    "safetyNote": "किसी भी रासायनिक खरपतवार नाशक के इस्तेमाल से पहले कृषि अधिकारी से सलाह जरूर लें।"
+  },
+  {
+    "id": "faq-26-en",
+    "topicId": "faq-26",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How do I know when my crop is ready to harvest?",
+    "keywords": ["harvest", "maturity", "ready", "time", "grain", "ripe"],
+    "answer": "1. Check if most pods, panicles, or heads have changed to their mature colour.\n2. Bite or press a few sample grains carefully: mature grains feel firm, not milky.\n3. Check local weather forecasts for a dry 2 to 3 day window.\n4. Harvest before over-ripening so grains do not shatter on the ground.",
+    "safetyNote": "Wait the full safety waiting period before harvesting if any spray was used earlier."
+  },
+  {
+    "id": "faq-26-te",
+    "topicId": "faq-26",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "పంట కోతకు సిద్ధమైందో లేదో ఎలా తెలుసుకోవాలి?",
+    "keywords": ["కోత", "పండడం", "గింజ", "సమయం"],
+    "answer": "1. పొలంలోని చాలావరకు కంకులు లేదా కాయలు పండిన రంగులోకి మారాయో చూడండి.\n2. కొన్ని గింజలను నొక్కి చూడండి: పాల దశ దాటి గింజ గట్టిగా ఉండాలి.\n3. రాబోయే 2–3 రోజులు వాతావరణం పొడిగా ఉందో లేదో చూసుకోండి.\n4. మరీ ముదిరి గింజ రాలిపోక ముందే కోత కోయండి.",
+    "safetyNote": "గతంలో ఏదైనా పిచికారీ చేసి ఉంటే, లేబుల్‌పై ఉన్న వేచి ఉండే కాలం పూర్తయిన తర్వాతే కోయండి."
+  },
+  {
+    "id": "faq-26-hi",
+    "topicId": "faq-26",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "कैसे पता चलेगा कि फसल कटाई के लिए तैयार है?",
+    "keywords": ["कटाई", "पकना", "दाना", "तैयार"],
+    "answer": "1. देखें कि ज़्यादातर बालियाँ या फलियां पकने का सही रंग ले चुकी हैं।\n2. कुछ दाने दबाकर जाँचें: पके दाने सख्त होते हैं, दूधिया नहीं।\n3. कटाई के लिए मौसम पूर्वानुमान में 2 से 3 सूखे दिनों का समय देखें।\n4. बहुत ज़्यादा पककर दाने झड़ने से पहले कटाई कर लें।",
+    "safetyNote": "यदि पहले कोई छिड़काव किया गया हो, तो सुरक्षित प्रतीक्षा अवधि पूरी होने के बाद ही कटाई करें।"
+  },
+  {
+    "id": "faq-27-en",
+    "topicId": "faq-27",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How do I protect harvested produce if unexpected rain comes?",
+    "keywords": ["rain", "cover", "tarpaulin", "harvested", "threshing", "floor"],
+    "answer": "1. Do not pile freshly cut crop on low ground where rainwater collects.\n2. Keep clean waterproof tarpaulins or plastic sheets close to the threshing floor.\n3. Tie covers securely at the edges with weights so wind cannot blow them off.\n4. Once rain stops, uncover and spread produce thinly to dry quickly.",
+    "safetyNote": "Never cover damp grain in airtight bags or heat and mold will spoil it."
+  },
+  {
+    "id": "faq-27-te",
+    "topicId": "faq-27",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "కోసిన పంటను అనుకోని వర్షం నుండి ఎలా కాపాడాలి?",
+    "keywords": ["వర్షం", "టార్పాలిన్", "కళ్ళం", "కోసిన పంట"],
+    "answer": "1. కోసిన పంటను వర్షపు నీరు చేరే లోతట్టు ప్రాంతాల్లో కుప్ప వేయవద్దు.\n2. కళ్ళం వద్దే బలమైన టార్పాలిన్ లేదా ప్లాస్టిక్ పట్టాలను సిద్ధంగా ఉంచుకోండి.\n3. గాలికి పట్టా ఎగిరిపోకుండా అంచుల వద్ద బరువులు ఉంచి కట్టండి.\n4. వర్షం తగ్గిన వెంటనే పట్టా తీసి పంటను పల్చగా ఆరబెట్టండి.",
+    "safetyNote": "తడిసిన గింజలను గాలి ఆడని సంచుల్లో కట్టి ఉంచవద్దు, లేకపోతే బూజు పడుతుంది."
+  },
+  {
+    "id": "faq-27-hi",
+    "topicId": "faq-27",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "अगर अचानक बारिश आ जाए तो कटी हुई फसल को कैसे बचाएँ?",
+    "keywords": ["बारिश", "तिरपाल", "खलिहान", "कटी फसल"],
+    "answer": "1. कटी हुई फसल को निचली जगह पर ढेर न लगाएँ जहाँ बारिश का पानी जमा होता हो।\n2. खलिहान के पास हमेशा मज़बूत तिरपाल या प्लास्टिक शीट तैयार रखें।\n3. तेज हवा से उड़ने से बचाने के लिए किनारों पर ईंट या पत्थर रखकर दबा दें।\n4. बारिश रुकते ही तिरपाल हटाकर उपज को पतला फैलाकर सुखाएँ।",
+    "safetyNote": "भीगे या नम अनाज को बंद बोरों में न भरें, वरना फफूँद से खराब हो जाएगा।"
+  },
+  {
+    "id": "faq-28-en",
+    "topicId": "faq-28",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How should I dry and store harvested grain safely?",
+    "keywords": ["storage", "dry", "grain", "bags", "moisture", "godown"],
+    "answer": "1. Dry grain on clean mats or tarpaulins in sunlight for 2 to 3 days until it cracks cleanly when bitten.\n2. Let sun-warmed grain cool in shade before filling into clean dry bags.\n3. Place bags on wooden planks or pallets away from damp walls and floor.\n4. Keep the storage room roof leak-free and airy.",
+    "safetyNote": "Damp grain heats up and grows harmful mold quickly."
+  },
+  {
+    "id": "faq-28-te",
+    "topicId": "faq-28",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "కోసిన ధాన్యాన్ని సురక్షితంగా ఎలా ఆరబెట్టి నిల్వ చేయాలి?",
+    "keywords": ["నిల్వ", "ఆరబెట్టడం", "ధాన్యం", "సంచులు", "తేమ"],
+    "answer": "1. ధాన్యాన్ని శుభ్రమైన టార్పాలిన్‌పై 2–3 రోజులు ఎండలో బాగా ఆరబెట్టండి (కొరికితే టప్‌మని విరగాలి).\n2. ఎండలో వేడెక్కిన ధాన్యాన్ని నీడలో చల్లారిన తర్వాతే శుభ్రమైన పొడి సంచుల్లో నింపండి.\n3. సంచులను తడి గోడలకు, నేలకు తాకకుండా కర్ర బల్లలపై ఉంచండి.\n4. నిల్వ గదిలో పైకప్పు లీక్ కాకుండా గాలి ఆడేలా చూసుకోండి.",
+    "safetyNote": "తడిగా ఉన్న ధాన్యాన్ని నిల్వ చేస్తే వేడెక్కి త్వరగా బూజు పట్టి పాడవుతుంది."
+  },
+  {
+    "id": "faq-28-hi",
+    "topicId": "faq-28",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "कटे हुए अनाज को सुरक्षित रूप से कैसे सुखाएँ और भंडारण करें?",
+    "keywords": ["भंडारण", "सुखाना", "अनाज", "बोरे", "नमी"],
+    "answer": "1. अनाज को साफ तिरपाल पर 2 से 3 दिन धूप में सुखाएँ जब तक दांत से तोड़ने पर कट की आवाज़ न आए।\n2. धूप से गर्म अनाज को छाया में ठंडा होने के बाद ही साफ सूखे बोरों में भरें।\n3. बोरों को नमी वाली दीवार और फर्श से दूर लकड़ी के तख्तों पर रखें।\n4. भंडारण कमरे की छत बिना रिसाव वाली और हवादार रखें।",
+    "safetyNote": "नम अनाज में जल्दी गर्मी और फफूँद लगती है जिससे फसल खराब हो जाती है।"
+  },
+  {
+    "id": "faq-29-en",
+    "topicId": "faq-29",
+    "language": "en",
+    "category": "crops_harvest",
+    "question": "How do I keep storage pests out of stored grain?",
+    "keywords": ["weevil", "storage pests", "insects", "bins", "clean"],
+    "answer": "1. Sweep and sun-dry storage bins and old sacks before placing new harvest inside.\n2. Seal small wall cracks so insects cannot hide there.\n3. Check stored bags every 2 weeks by smelling and looking at bag seams.\n4. Re-dry grain in sunlight promptly if slight dampness is noticed.",
+    "safetyNote": "Never mix unlabelled chemical tablets into food grain. Ask your local agriculture officer for safe storage advice."
+  },
+  {
+    "id": "faq-29-te",
+    "topicId": "faq-29",
+    "language": "te",
+    "category": "crops_harvest",
+    "question": "నిల్వ చేసిన ధాన్యంలో పురుగులు రాకుండా ఎలా కాపాడాలి?",
+    "keywords": ["పురుగులు", "నిల్వ", "డబ్బాలు", "సంచులు", "శుభ్రం"],
+    "answer": "1. కొత్త పంట పెట్టే ముందు గిడ్డంగిని, పాత సంచులను శుభ్రం చేసి ఎండలో ఆరబెట్టండి.\n2. పురుగులు దాక్కునే గోడ పగుళ్ళను మూసివేయండి.\n3. ప్రతి 2 వారాలకొకసారి సంచుల కుట్ల దగ్గర చూసి పరిశీలించండి.\n4. కొద్దిగా తడి అనిపిస్తే వెంటనే మళ్ళీ ఎండలో ఆరబెట్టండి.",
+    "safetyNote": "ఆహార ధాన్యంలో తెలియని రసాయన బిళ్ళలు కలపవద్దు. సురక్షిత నిల్వ కోసం వ్యవసాయ అధికారిని అడగండి."
+  },
+  {
+    "id": "faq-29-hi",
+    "topicId": "faq-29",
+    "language": "hi",
+    "category": "crops_harvest",
+    "question": "भंडार किए गए अनाज को घुन और कीड़ों से कैसे बचाएँ?",
+    "keywords": ["घुन", "भंडार कीट", "सफाई", "बोरे"],
+    "answer": "1. नया अनाज रखने से पहले कोठी, कमरे और पुराने बोरों को साफ कर धूप में सुखाएँ।\n2. दीवार की छोटी दरारें बंद करें ताकि कीड़े न छिपें।\n3. हर 2 सप्ताह में बोरों की सिलाई और गंध की जाँच करें।\n4. थोड़ी भी नमी लगे तो अनाज को तुरंत फिर से धूप में सुखाएँ।",
+    "safetyNote": "खाने के अनाज में बिना जानकारी की रासायनिक गोलियाँ न मिलाएँ। सुरक्षित तरीके के लिए कृषि अधिकारी से पूछें।"
+  },
+  {
+    "id": "faq-30-en",
+    "topicId": "faq-30",
+    "language": "en",
+    "category": "safety_expert",
+    "question": "What safety gear should I wear when handling farm sprays?",
+    "keywords": ["safety", "gloves", "mask", "spray", "handling", "clothes"],
+    "answer": "1. Wear long sleeves, full trousers, gloves, eye protection, and a clean face mask.\n2. Never spray against strong wind so mist does not blow back onto your face.\n3. Do not eat, drink, or smoke while handling sprays.\n4. Wash hands, face, and clothes separately with soap immediately after finishing.",
+    "safetyNote": "Keep children and farm animals far away from spraying areas and chemical containers."
+  },
+  {
+    "id": "faq-30-te",
+    "topicId": "faq-30",
+    "language": "te",
+    "category": "safety_expert",
+    "question": "పొలంలో మందులు పిచికారీ చేసేటప్పుడు ఎలాంటి జాగ్రత్తలు తీసుకోవాలి?",
+    "keywords": ["జాగ్రత్తలు", "మాస్క్", "గ్లౌవులు", "పిచికారీ", "భద్రత"],
+    "answer": "1. పూర్తి చేతుల చొక్కా, ప్యాంట్, గ్లౌవులు, కళ్ళద్దాలు మరియు శుభ్రమైన మాస్క్ ధరించండి.\n2. గాలి ఎదురుగా పిచికారీ చేయకండి—మందు మీ ముఖంపై పడకుండా గాలి వాటున మాత్రమే కొట్టండి.\n3. మందు కలిపేటప్పుడు లేదా కొట్టేటప్పుడు ఏమీ తినవద్దు, తాగవద్దు.\n4. పని పూర్తి కాగానే చేతులు, ముఖం, బట్టలను సబ్బుతో వేరుగా ఉతకండి.",
+    "safetyNote": "పిల్లలను మరియు పశువులను మందు డబ్బాలకు, పిచికారీ చేసిన చోటుకు దూరంగా ఉంచండి."
+  },
+  {
+    "id": "faq-30-hi",
+    "topicId": "faq-30",
+    "language": "hi",
+    "category": "safety_expert",
+    "question": "खेत में छिड़काव करते समय कौन सी सुरक्षा सावधानियाँ रखनी चाहिए?",
+    "keywords": ["सुरक्षा", "दस्ताने", "मास्क", "छिड़काव", "सावधानी"],
+    "answer": "1. पूरी आस्तीन की कमीज़, पैंट, दस्ताने, चश्मा और साफ मास्क पहनें।\n2. तेज़ हवा के उल्टी दिशा में छिड़काव न करें ताकि फुहार चेहरे पर न आए।\n3. दवा मिलाते या छिड़कते समय कुछ भी खाएँ-पिएँ या धूम्रपान न करें।\n4. काम खत्म होते ही हाथ, मुँह और कपड़े अलग से साबुन से धोएँ।",
+    "safetyNote": "बच्चों और पशुओं को छिड़काव वाले खेत और दवा के डिब्बों से दूर रखें।"
+  },
+  {
+    "id": "faq-31-en",
+    "topicId": "faq-31",
+    "language": "en",
+    "category": "safety_expert",
+    "question": "How should I confirm the right spray product and store empty bottles?",
+    "keywords": ["label", "dealer", "bottles", "storage", "confirm", "dose"],
+    "answer": "1. Always ask your local agriculture officer or licensed dealer for the approved product and dose.\n2. Read the colour triangle, safety warnings, and waiting period on the label.\n3. Lock original bottles upright in a dry place out of children's reach—never pour into drink bottles.\n4. Rinse and safely crush or bury empty containers away from wells and ponds as advised on the label.",
+    "safetyNote": "Never reuse empty spray bottles for drinking water, milk, oil, or food."
+  },
+  {
+    "id": "faq-31-te",
+    "topicId": "faq-31",
+    "language": "te",
+    "category": "safety_expert",
+    "question": "సరైన మందును ఎలా నిర్ధారించుకోవాలి? ఖాళీ డబ్బాలను ఏం చేయాలి?",
+    "keywords": ["లేబుల్", "ఖాళీ డబ్బాలు", "నిర్ధారణ", "డీలర్"],
+    "answer": "1. ఎప్పుడూ స్థానిక వ్యవసాయ అధికారి లేదా లైసెన్స్ పొందిన డీలర్ వద్ద మాత్రమే సరైన మందు, మోతాదు అడగండి.\n2. డబ్బాపై ఉన్న రంగు గుర్తు, భద్రతా హెచ్చరికలు మరియు కోతకు ముందు ఆగాల్సిన రోజులను చదవండి.\n3. డబ్బాలను పిల్లలకు అందకుండా తాళం వేసి ఉంచండి—తాగే నీటి సీసాల్లో ఎప్పుడూ పోయకండి.\n4. ఖాళీ డబ్బాలను బావులు, చెరువులకు దూరంగా లేబుల్ ప్రకారం సురక్షితంగా నాశనం చేయండి.",
+    "safetyNote": "ఖాళీ మందు డబ్బాలను నీరు, నూనె లేదా ఆహారం కోసం ఎప్పటికీ తిరిగి వాడకండి."
+  },
+  {
+    "id": "faq-31-hi",
+    "topicId": "faq-31",
+    "language": "hi",
+    "category": "safety_expert",
+    "question": "सही दवा की पुष्टि कैसे करें और खाली डिब्बों का क्या करें?",
+    "keywords": ["लेबल", "खाली डिब्बे", "पुष्टि", "विक्रेता"],
+    "answer": "1. हमेशा कृषि अधिकारी या लाइसेंस प्राप्त विक्रेता से ही सही दवा और मात्रा की पुष्टि करें।\n2. डिब्बे पर रंग का निशान, सुरक्षा चेतावनी और कटाई से पहले रुकने का समय पढ़ें।\n3. दवा की असली बोतलें बच्चों से दूर ताले में रखें—कभी पानी की बोतल में न पलटें।\n4. खाली डिब्बों को कुएँ और तालाब से दूर लेबल के निर्देशानुसार सुरक्षित नष्ट करें।",
+    "safetyNote": "खाली दवा की बोतलों को कभी पीने के पानी, दूध, तेल या खाने के लिए दोबारा इस्तेमाल न करें।"
+  },
+  {
+    "id": "faq-32-en",
+    "topicId": "faq-32",
+    "language": "en",
+    "category": "safety_expert",
+    "question": "When should I contact an agriculture expert right away?",
+    "keywords": ["expert", "officer", "rbk", "kvk", "emergency", "outbreak"],
+    "answer": "1. When a disease or pest spreads across many plants in 1 to 2 days.\n2. When plants wilt or dry up quickly even with proper soil moisture.\n3. After severe hail, flood, or cyclone damage.\n4. Whenever you or someone in your family feels dizzy or unwell after field spraying—seek medical care right away.",
+    "safetyNote": "Saved farming guides cannot replace an agriculture officer's field inspection or a doctor."
+  },
+  {
+    "id": "faq-32-te",
+    "topicId": "faq-32",
+    "language": "te",
+    "category": "safety_expert",
+    "question": "వ్యవసాయ నిపుణుడిని ఎప్పుడు వెంటనే సంప్రదించాలి?",
+    "keywords": ["నిపుణుడు", "అధికారి", "RBK", "KVK", "అత్యవసరం"],
+    "answer": "1. 1–2 రోజుల్లోనే పొలంలో చాలా మొక్కలకు తెగులు లేదా పురుగు వేగంగా వ్యాపిస్తే.\n2. నేలలో తగినంత తేమ ఉన్నా మొక్కలు త్వరగా వాడిపోతుంటే.\n3. వడగళ్ళు, వరదలు లేదా తుఫాను వల్ల పంటకు పెద్ద నష్టం జరిగితే.\n4. పిచికారీ తర్వాత మీకు లేదా కుటుంబ సభ్యులకు కళ్ళు తిరగడం, అస్వస్థత అనిపిస్తే వెంటనే డాక్టర్ వద్దకు వెళ్ళండి.",
+    "safetyNote": "ఫోన్‌లో సేవ్ చేసిన సమాచారం నిపుణుడి ప్రత్యక్ష పరిశీలనకు లేదా వైద్యునికి ప్రత్యామ్నాయం కాదు."
+  },
+  {
+    "id": "faq-32-hi",
+    "topicId": "faq-32",
+    "language": "hi",
+    "category": "safety_expert",
+    "question": "कृषि विशेषज्ञ या अधिकारी से तुरंत कब संपर्क करना चाहिए?",
+    "keywords": ["विशेषज्ञ", "अधिकारी", "KVK", "प्रकोप", "आपातकाल"],
+    "answer": "1. जब 1 से 2 दिन में ही खेत के कई पौधों में रोग या कीट तेजी से फैल जाए।\n2. मिट्टी में नमी होने के बावजूद पौधे तेजी से सूखने या मुरझाने लगें।\n3. ओलावृष्टि, बाढ़ या तूफ़ान से फसल को बड़ा नुकसान होने पर।\n4. छिड़काव के बाद किसी को चक्कर या तबीयत खराब लगे—तुरंत डॉक्टर को दिखाएँ।",
+    "safetyNote": "सेव की गई जानकारी कृषि अधिकारी के खेत निरीक्षण या डॉक्टर की जगह नहीं ले सकती।"
+  }
+]

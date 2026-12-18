@@ -1,0 +1,18 @@
+{
+  "name": "farmguard-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FarmGuard AI - Voice-First Intelligent Farming Assistance and Direct Farmer-to-Buyer Agricultural Marketplace",
+  "scripts": {
+    "install:backend": "npm install --prefix backend",
+    "install:frontend": "npm install --prefix frontend",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "node -e \"const {spawn}=require('child_process'); const b=spawn('npm',['run','dev:backend'],{stdio:'inherit',shell:true}); const f=spawn('npm',['run','dev:frontend'],{stdio:'inherit',shell:true}); process.on('SIGINT',()=>{b.kill();f.kill();process.exit();});\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend",
+    "preview": "npm run preview --prefix frontend",
+    "test": "npm run test:step13b --prefix backend"
+  }
+}

@@ -1,0 +1,1086 @@
+# FARMGUARD AI – COMPLETE DEVELOPMENT MASTER PROMPT
+
+Act as a senior full-stack developer, AI engineer, UI/UX designer, database architect, and software engineer.
+
+I am developing a project called:
+
+**FarmGuard AI – Voice-First Intelligent Farming Assistance and Direct Farmer-to-Buyer Agricultural Marketplace.**
+
+Your task is to develop a complete, functional, responsive, multilingual web application that connects farmers directly with buyers while providing AI-powered agricultural assistance.
+
+This application has two major objectives:
+
+1. Help farmers through a multilingual AI voice and text assistant.
+2. Allow farmers to sell their agricultural products directly to buyers without unnecessary middlemen.
+
+The application is designed for ordinary farmers, including people with limited education, people who cannot read or write properly, and people who are not comfortable using complicated mobile applications.
+
+Prioritize simplicity, accessibility, voice interaction, direct selling, and ease of use.
+
+---
+
+# 1. CORE PROJECT OBJECTIVE
+
+FarmGuard AI should work as both:
+
+- A personal AI farming assistant.
+- A direct farmer-to-buyer agricultural marketplace.
+
+FarmGuard AI supports exactly two user roles (**Farmer** and **Buyer**) with two separate, tailored user experiences.
+
+Farmers should be able to:
+
+- Register and access their accounts.
+- Select Telugu, Hindi, or English.
+- Ask farming questions using voice or text.
+- Receive AI-generated answers in their preferred language.
+- Get agricultural guidance.
+- Check actual weather information.
+- Add their agricultural products for sale.
+- Set their own product prices.
+- Receive purchase requests directly from buyers.
+- Accept or reject purchase requests.
+- Coordinate product collection or delivery directly with buyers.
+- Track their sales and orders.
+
+Buyers should be able to:
+
+- Register and access their accounts.
+- Browse agricultural products.
+- Search for products.
+- Compare prices.
+- View farmer and product information.
+- Contact farmers directly.
+- Send purchase requests.
+- Negotiate prices directly with farmers.
+- Track their orders.
+
+**MAIN BUSINESS MODEL:**
+
+Farmers sell directly to buyers through FarmGuard AI.
+
+Do not introduce unnecessary middlemen, brokers, commission agents, or mandatory intermediaries into the transaction process.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Frontend:
+
+- React.js
+- JavaScript
+- Tailwind CSS
+- Responsive design
+- Lucide React icons
+
+Backend:
+
+- Node.js
+- Express.js
+- REST APIs
+
+Database:
+
+- MongoDB
+- Mongoose
+
+AI:
+
+- Google Gemini API
+- Multilingual AI responses
+- Speech-to-text
+- Text-to-speech
+
+Voice:
+
+- Browser SpeechRecognition where supported.
+- Browser SpeechSynthesis for voice output.
+- Integrate suitable alternative speech services if browser support is insufficient.
+
+Weather:
+
+- Real weather API.
+- Display actual weather information.
+- Never generate fake weather data.
+
+Authentication:
+
+- JWT authentication.
+- bcrypt password hashing.
+- Role-based access control.
+
+---
+
+# 3. SIMPLE FARMER-FRIENDLY UI/UX
+
+This is one of the highest-priority requirements.
+
+The application must be understandable even for farmers who cannot read English or have limited education.
+
+Design requirements:
+
+1. Large buttons.
+2. Simple icons with understandable labels.
+3. Easy navigation.
+4. Large readable fonts.
+5. High-contrast colors.
+6. Minimal menus.
+7. Simple sentences.
+8. Mobile-first design.
+9. Large microphone button.
+10. Audio instructions wherever useful.
+11. Avoid unnecessary technical terminology.
+12. Avoid complicated charts and tables.
+
+Visual design:
+
+- Natural green primary color.
+- White backgrounds.
+- Light green sections.
+- Rounded buttons.
+- Simple cards.
+- Clean typography.
+- Friendly agricultural illustrations and icons.
+
+Create two separate user experiences: one for farmers and one for buyers.
+
+Do not show the same complicated dashboard to both roles.
+
+---
+
+# 4. MULTILINGUAL SYSTEM
+
+Support:
+
+1. Telugu.
+2. Hindi.
+3. English.
+
+Language selection should be available during registration and inside the application.
+
+All important application elements must support these languages:
+
+- Navigation.
+- Dashboard.
+- Buttons.
+- Forms.
+- Product listings.
+- Marketplace.
+- Notifications.
+- Error messages.
+- Purchase requests.
+- AI responses.
+- Voice recognition.
+- Voice output.
+
+Example:
+
+If a farmer selects Telugu, the farmer dashboard and all farmer-facing features should appear in Telugu.
+
+If a buyer selects Hindi, the buyer dashboard and marketplace should appear in Hindi.
+
+Store the preferred language in MongoDB.
+
+Allow users to change languages whenever they want.
+
+---
+
+# 5. VOICE-FIRST AI FARMING ASSISTANT
+
+This is the most important AI feature.
+
+Create a simple voice assistant interface with:
+
+- Large microphone button.
+- Tap-to-speak instruction.
+- Language selector.
+- Listening animation.
+- Recognized question display.
+- AI answer display.
+- Speaker button.
+- Stop audio button.
+- Normal text input.
+
+Voice workflow:
+
+1. User selects a language.
+2. User taps the microphone.
+3. Application listens.
+4. Speech is converted into text.
+5. Recognized text is displayed.
+6. Question is sent to the backend.
+7. Backend sends it to Google Gemini API.
+8. Gemini generates an answer in the selected language.
+9. Answer is displayed.
+10. Answer is converted into speech.
+11. User listens to the response.
+
+Example:
+
+Farmer speaks in Telugu:
+
+"My paddy leaves are turning yellow. What should I do?"
+
+The application should understand the Telugu question and provide a simple Telugu answer in both text and voice.
+
+Support:
+
+- Telugu voice input.
+- Hindi voice input.
+- English voice input.
+- Telugu voice output.
+- Hindi voice output.
+- English voice output.
+- Multilingual text chat.
+- Follow-up conversations.
+
+Voice and text must use the same AI backend.
+
+Handle microphone permission errors, unsupported browsers, network failures, missing language voices, and Gemini API errors.
+
+Never pretend that an operation succeeded when it failed.
+
+---
+
+# 6. GOOGLE GEMINI AI INTEGRATION
+
+Integrate Google Gemini API securely through the backend.
+
+The AI assistant should support:
+
+- Crop recommendations.
+- Fertilizer guidance.
+- Pest and disease information.
+- Irrigation advice.
+- Soil improvement suggestions.
+- Crop growth guidance.
+- Harvesting suggestions.
+- Weather-related farming suggestions.
+- General farming questions.
+
+AI response requirements:
+
+- Simple language.
+- Short sentences.
+- Practical steps.
+- Selected language.
+- Follow-up questions when necessary.
+- Understand previous conversation context.
+
+Agricultural safety:
+
+- Do not invent pesticide dosages.
+- Do not provide unsupported fertilizer quantities.
+- Ask for crop, location, and growth stage when necessary.
+- Clearly distinguish AI-generated suggestions from verified agricultural information.
+- Recommend agricultural expert assistance when appropriate.
+
+Keep the Gemini API key in backend environment variables.
+
+Never expose API keys in frontend code.
+
+---
+
+# 7. FARMER DASHBOARD
+
+Create a separate Farmer Dashboard.
+
+Display:
+
+- Welcome message.
+- Farmer name.
+- Preferred language.
+- Weather information.
+- My crops.
+- My listed products.
+- Available quantity.
+- Pending purchase requests.
+- Accepted orders.
+- Recent notifications.
+
+Main dashboard actions:
+
+1. Talk to AI Assistant.
+2. My Crops.
+3. Sell My Products.
+4. Buyer Requests.
+5. My Orders.
+6. Weather.
+7. Notifications.
+8. My Profile.
+
+Use large cards and simple icons.
+
+Make the voice assistant and Sell My Products options prominent.
+
+---
+
+# 8. FARM MANAGEMENT
+
+Allow farmers to:
+
+- Add farm details.
+- Enter farm location.
+- Enter farm area.
+- Add crop names.
+- Enter planting dates.
+- View registered crops.
+- Update crop details.
+- Remove crops.
+
+Connect crop information to the farmer's marketplace listings.
+
+---
+
+# 9. DIRECT FARMER-TO-BUYER MARKETPLACE
+
+THIS IS A CORE FEATURE OF FARMGUARD AI.
+
+Build a complete agricultural marketplace where farmers can sell their products directly to buyers.
+
+The marketplace must not depend on unnecessary brokers, agents, or middlemen.
+
+## A. Farmer Product Listing
+
+Create a Sell Products section in the Farmer Dashboard.
+
+Farmers should be able to:
+
+- Add a new agricultural product.
+- Select crop or product name.
+- Enter product variety.
+- Upload product photographs.
+- Enter available quantity.
+- Select quantity unit (kg, quintal, tonne).
+- Set price per unit.
+- Enter product quality or grade.
+- Enter harvest date.
+- Enter farm location.
+- Add a short product description.
+- Publish the product.
+
+Example product:
+
+Product: Paddy Rice
+
+Quantity: 50 quintals
+
+Price: ₹2,300 per quintal
+
+Location: Andhra Pradesh
+
+Harvest date: December 2026
+
+Availability: Available
+
+Once published, the product should appear in the Buyer Marketplace.
+
+Farmers must be able to:
+
+- Edit their listings.
+- Update available quantity.
+- Change prices.
+- Mark products as unavailable.
+- Delete listings when appropriate.
+- View interested buyers.
+- View purchase requests.
+- Accept or reject requests.
+
+Farmers should control their own selling prices.
+
+Do not automatically change farmer prices.
+
+## B. Buyer Registration and Login
+
+Create a completely separate Buyer Registration and Login system.
+
+Buyer registration fields:
+
+- Full name.
+- Mobile number.
+- Email (optional if supported by the authentication design).
+- Password.
+- Location.
+- Buyer type (individual, retailer, wholesaler, restaurant, or business).
+- Preferred language.
+
+Buyers should have a dedicated Buyer Dashboard.
+
+## C. Buyer Marketplace
+
+Create an attractive agricultural marketplace.
+
+Display products listed by farmers.
+
+Each product card should show:
+
+- Product image.
+- Product name.
+- Farmer's selling price.
+- Available quantity.
+- Product quality or grade.
+- Farm location.
+- Harvest date.
+- Farmer information.
+- Availability status.
+
+Add marketplace functionality:
+
+- Search by crop name.
+- Filter by location.
+- Filter by price range.
+- Filter by available quantity.
+- Filter by product category.
+- Sort by lowest price.
+- Sort by highest price.
+- Sort by recently added products.
+
+Provide a product details page.
+
+Buyers should be able to compare products from different farmers.
+
+Do not fabricate product listings, farmer details, or availability.
+
+## D. Direct Buyer-to-Farmer Communication
+
+Buyers should be able to contact farmers directly.
+
+Implement:
+
+- Send purchase request.
+- Enter required quantity.
+- Propose a price.
+- Send an optional message.
+- View farmer response.
+- Negotiate price.
+- Accept or reject offers.
+
+Farmers should receive purchase request notifications.
+
+Buyers should receive farmer responses.
+
+Provide a direct communication system using in-app messaging or a consent-based contact option.
+
+Protect users' personal contact information.
+
+Do not expose private phone numbers without permission.
+
+## E. Purchase Request Workflow
+
+Implement this complete workflow:
+
+1. Farmer registers.
+2. Farmer adds agricultural products.
+3. Farmer sets the price and quantity.
+4. Product appears in the marketplace.
+5. Buyer registers.
+6. Buyer browses available products.
+7. Buyer selects a product.
+8. Buyer enters the required quantity.
+9. Buyer submits a purchase request.
+10. Farmer receives a notification.
+11. Farmer reviews the request.
+12. Farmer accepts, rejects, or proposes a different price.
+13. Buyer receives the response.
+14. Both parties confirm the order.
+15. Farmer and buyer coordinate pickup or delivery directly.
+16. Order status is updated.
+17. Buyer and farmer can view completed orders.
+
+Order statuses:
+
+- Pending.
+- Offer Received.
+- Negotiation.
+- Accepted.
+- Rejected.
+- Collection Scheduled.
+- Ready for Pickup.
+- In Transit.
+- Completed.
+- Cancelled.
+
+## F. Direct Transaction Model – NO UNNECESSARY MIDDLEMEN
+
+This requirement is extremely important.
+
+FarmGuard AI should connect farmers and buyers directly.
+
+The platform must:
+
+- Allow farmers to set their own prices.
+- Allow buyers to contact farmers directly.
+- Allow direct price negotiation.
+- Allow both parties to decide collection or delivery arrangements.
+- Avoid mandatory broker approval.
+- Avoid assigning unnecessary intermediaries.
+- Avoid automatically controlling farmer prices.
+- Avoid mandatory commissions or broker fees.
+- Avoid any mandatory intermediary or third-party approval on purchases.
+
+Ordinary farmer-to-buyer transactions happen directly between the two parties without any broker, middleman, or approval gate.
+
+Payments should only be marked successful when an actual payment provider confirms them.
+
+If online payment integration is not configured, support an agreed offline payment or direct payment arrangement and clearly display the payment status.
+
+Do not claim to process payments that are not actually integrated.
+
+## G. Buyer Dashboard
+
+Create a separate Buyer Dashboard with:
+
+1. Marketplace.
+2. Search Products.
+3. My Purchase Requests.
+4. Price Negotiations.
+5. My Orders.
+6. Messages.
+7. Notifications.
+8. Profile.
+9. Logout.
+
+Make it easy for buyers to browse products and purchase directly from farmers.
+
+---
+
+# 10. PLATFORM GOVERNANCE WITHOUT ADMIN
+
+FarmGuard AI operates strictly as a two-role platform (**Farmer** and **Buyer**).
+
+- There is **no admin role**, **no admin login**, **no admin dashboard**, **no admin routes**, and **no admin controllers**.
+- Farmers and buyers register, list products, negotiate prices, and complete ordinary transactions directly with one another without mandatory approval or intermediaries.
+- Account safety, listing integrity, and order rules are enforced automatically through input validation, role-based ownership checks (farmers manage only their own listings; buyers manage only their own requests), overselling safeguards, and direct user controls.
+
+---
+
+# 11. WEATHER INFORMATION
+
+Integrate a real weather API.
+
+Display:
+
+- Current temperature.
+- Rain probability.
+- Humidity.
+- Weather conditions.
+- Weather alerts.
+
+Provide simple farming suggestions based on actual weather data.
+
+Do not display invented weather information.
+
+---
+
+# 12. NOTIFICATIONS AND REMINDERS
+
+Provide notifications for:
+
+Farmer:
+
+- New buyer purchase request.
+- New buyer message.
+- Price negotiation.
+- Order acceptance.
+- Collection reminders.
+- Weather alerts.
+- Harvest reminders.
+
+Buyer:
+
+- New message from farmer.
+- Farmer accepted request.
+- Farmer rejected request.
+- Price counteroffer.
+- Order status changes.
+- Collection reminders.
+
+Store notifications in MongoDB.
+
+Display notifications in the user's selected language.
+
+Prepare an SMS integration-ready architecture.
+
+Do not claim SMS delivery unless an actual SMS provider confirms delivery.
+
+---
+
+# 13. LOW-CONNECTIVITY AND OFFLINE-FIRST SUPPORT
+
+This is a critical requirement for FarmGuard AI because many farmers may have slow internet connections, unstable mobile networks, or no internet access in their agricultural areas.
+
+Build FarmGuard AI using an offline-first architecture.
+
+## A. Offline Application Access
+
+- Implement Progressive Web App (PWA) support.
+- Use Service Workers to cache essential application pages, CSS, JavaScript, icons, and assets.
+- Allow farmers to reopen the application without an internet connection.
+- Display a clear Online or Offline status.
+- Store previously loaded crop information, farm details, and farming advice locally.
+
+## B. Local Data Storage
+
+- Use IndexedDB for structured offline data storage.
+- Allow farmers to add or edit farm details and crop information offline.
+- Save supported product listing changes locally.
+- Preserve user-entered information if the internet disconnects.
+- Clearly indicate that locally saved information has not yet reached the server.
+
+## C. Automatic Data Synchronization
+
+- Create an offline action queue.
+- Store supported actions locally when the internet is unavailable.
+- Automatically synchronize pending actions when connectivity returns.
+- Prevent duplicate submissions.
+- Handle synchronization failures and data conflicts.
+- Display synchronization states:
+  - Pending
+  - Syncing
+  - Synced
+  - Failed
+- Never show a transaction, purchase request, or marketplace update as successful until the backend confirms it.
+- Ask users to review conflicting changes when automatic resolution is unsafe.
+
+## D. SMS Support
+
+Prepare an integration-ready SMS notification system.
+
+Support notifications for:
+
+- New buyer purchase requests.
+- Order acceptance or rejection.
+- Price negotiation updates.
+- Collection schedules.
+- Important weather alerts.
+- Harvest reminders.
+
+Use an actual SMS gateway when configured.
+
+SMS must work without mobile data when cellular SMS service is available. Do not claim that a message was delivered unless the SMS provider confirms its delivery status.
+
+## E. Feature-Phone and IVR Support
+
+Prepare the architecture for farmers who use basic keypad phones instead of smartphones.
+
+Support future integration with:
+
+- SMS-based information services.
+- IVR (Interactive Voice Response) phone calls.
+- Regional-language voice instructions.
+- Basic order and notification updates.
+
+Design the backend so these services can connect to the same farmer, product, and order database.
+
+Do not claim IVR or feature-phone functionality is operational until the required telephony service is integrated and tested.
+
+## F. Low-Data Mode
+
+Create a low-data mode for slow mobile networks.
+
+Implement:
+
+- Image compression before upload.
+- Responsive image loading.
+- Lazy loading.
+- Pagination for marketplace products.
+- Lightweight API responses.
+- Avoid unnecessary background requests.
+- Avoid autoplay videos and heavy animations.
+- Provide a text-focused interface.
+- Load only essential information when connectivity is weak.
+
+Allow users to switch between normal mode and low-data mode.
+
+## G. Offline Voice Farming Assistant
+
+Provide basic offline farming assistance.
+
+Implement:
+
+- A small locally stored multilingual farming FAQ dataset.
+- Telugu, Hindi, and English saved questions and answers.
+- Search saved answers when the internet is unavailable.
+- Display and read saved answers aloud when supported by the device.
+- Clearly identify offline answers as previously saved information.
+- Use on-device speech recognition only where the browser or device supports it.
+- Provide text input as a fallback.
+
+When internet is available, send new questions to Gemini through the secure backend.
+
+Important: Gemini-generated answers, fresh weather information, and real-time marketplace operations require internet connectivity. Never pretend that these services work offline.
+
+## H. Offline-Friendly User Experience
+
+- Display a visible connection-status indicator.
+- Show the number of pending offline actions.
+- Provide a manual retry option for failed synchronization.
+- Give simple messages in Telugu, Hindi, and English.
+- Use large buttons and simple instructions.
+- Avoid losing information when the network disconnects.
+
+## I. Testing Requirements
+
+Test the application under:
+
+1. Normal internet connection.
+2. Slow internet connection.
+3. Completely disconnected internet.
+4. Internet disconnection during form submission.
+5. Internet restoration and automatic synchronization.
+6. Duplicate submission attempts.
+7. Failed synchronization.
+8. Offline multilingual FAQ search.
+9. SMS provider failure and delivery-status handling.
+
+Ensure that offline improvements do not break existing farmer, buyer, marketplace, and authentication functionality.
+
+The goal is to make FarmGuard AI useful even in rural areas with poor connectivity, while honestly identifying which features require internet access.
+
+---
+
+# 14. AUTHENTICATION AND ROLE MANAGEMENT
+
+Implement two roles only:
+
+1. Farmer (`"farmer"`).
+2. Buyer (`"buyer"`).
+
+Do not introduce any third role.
+
+Registration and login should be role-aware.
+
+Farmer should access only farmer features.
+
+Buyer should access only buyer features.
+
+Implement:
+
+- JWT authentication.
+- bcrypt password hashing.
+- Protected routes.
+- Two-role authorization (`"farmer"` and `"buyer"` only).
+- Profile management.
+- Preferred language settings.
+- Secure logout.
+
+Do not allow users to access the other role's private dashboard or pages by changing the URL.
+
+---
+
+# 15. DATABASE STRUCTURE
+
+Use MongoDB and Mongoose.
+
+Create the following models:
+
+1. Users
+
+   - Name.
+   - Mobile number.
+   - Email.
+   - Password hash.
+   - Role (enum of `["farmer", "buyer"]` only).
+   - Preferred language.
+   - Location.
+   - Profile details.
+
+2. Farms
+
+   - Farmer ID.
+   - Farm area.
+   - Farm location.
+   - Crop details.
+
+3. Crops
+
+   - Farmer ID.
+   - Crop name.
+   - Variety.
+   - Planting date.
+   - Harvest date.
+
+4. Products
+
+   - Farmer ID.
+   - Product name.
+   - Description.
+   - Images.
+   - Quantity.
+   - Unit.
+   - Price.
+   - Quality.
+   - Location.
+   - Availability.
+
+5. PurchaseRequests
+
+   - Buyer ID.
+   - Farmer ID.
+   - Product ID.
+   - Requested quantity.
+   - Proposed price.
+   - Message.
+   - Request status.
+
+6. Orders
+
+   - Farmer ID.
+   - Buyer ID.
+   - Product ID.
+   - Quantity.
+   - Agreed price.
+   - Total amount.
+   - Payment status.
+   - Collection or delivery details.
+   - Order status.
+
+7. Messages
+
+   - Sender ID.
+   - Receiver ID.
+   - Order or request ID.
+   - Message content.
+   - Timestamp.
+
+8. Notifications
+
+   - User ID.
+   - Notification type.
+   - Message.
+   - Language.
+   - Read status.
+
+9. ChatHistory
+
+   - User ID.
+   - Question.
+   - AI answer.
+   - Language.
+   - Input method.
+   - Timestamp.
+
+Use proper MongoDB references and validation.
+
+Implement safeguards against overselling products and duplicate order confirmation.
+
+---
+
+# 16. PROJECT ARCHITECTURE
+
+Frontend:
+
+frontend/
+
+- src/
+  - components/
+  - pages/
+  - layouts/
+  - services/
+  - hooks/
+  - context/
+  - translations/
+  - assets/
+  - App.jsx
+  - main.jsx
+
+Backend:
+
+backend/
+
+- config/
+- controllers/
+- models/
+- routes/
+- middleware/
+- services/
+- utils/
+- server.js
+
+Also include:
+
+- .env.example
+- README.md
+- package.json
+- API documentation.
+
+Keep code modular, clean, reusable, and maintainable.
+
+---
+
+# 17. SECURITY AND ERROR HANDLING
+
+- Store API keys securely.
+- Use environment variables.
+- Validate all inputs.
+- Hash passwords.
+- Implement two-role authorization (`"farmer"` and `"buyer"` only).
+- Protect private routes.
+- Secure product image uploads.
+- Prevent unauthorized product editing.
+- Prevent unauthorized order modification.
+- Validate product quantities and prices.
+- Protect user contact information.
+- Prevent overselling.
+- Handle API failures.
+- Use appropriate request limits.
+- Do not hardcode successful responses.
+
+---
+
+# 18. DEVELOPMENT INSTRUCTIONS FOR ANTIGRAVITY
+
+Before implementing:
+
+1. Inspect the existing project folder.
+2. Understand the current code and installed dependencies.
+3. Preserve existing working features.
+4. Do not unnecessarily delete existing files.
+5. Identify missing features.
+6. Prepare a clear implementation plan.
+7. Implement modules step by step.
+
+Development order:
+
+1. Build the simple farmer-friendly UI.
+2. Implement Telugu, Hindi, and English support.
+3. Implement two-role authentication (Farmer and Buyer).
+4. Build the Farmer Dashboard.
+5. Build the Buyer Dashboard.
+6. Implement farmer product listings.
+7. Implement the Buyer Marketplace.
+8. Implement direct purchase requests.
+9. Implement direct messaging and price negotiation.
+10. Implement order management.
+11. Implement MongoDB integration.
+12. Integrate Gemini AI.
+13. Implement multilingual voice input and output.
+14. Implement farm and crop management.
+15. Integrate real weather information.
+16. Implement notifications.
+17. Implement PWA and offline caching.
+18. Test all major features.
+19. Prepare deployment instructions.
+
+IMPORTANT:
+
+Do not stop after creating the UI.
+
+Implement actual working frontend-backend communication.
+
+Connect MongoDB.
+
+Implement actual authentication.
+
+Implement actual marketplace operations.
+
+Integrate Gemini API securely.
+
+If an external API key is missing, provide an environment variable placeholder and clear configuration instructions.
+
+Do not create fake successful transactions or fake AI responses.
+
+---
+
+# 19. FINAL PROJECT REQUIREMENTS
+
+The final FarmGuard AI application must include:
+
+AI AND VOICE:
+
+- Gemini AI integration.
+- Telugu, Hindi, and English.
+- Multilingual voice input.
+- Multilingual text input.
+- Multilingual AI responses.
+- Multilingual voice output.
+- Conversation history.
+
+FARMER FEATURES:
+
+- Farmer registration and login.
+- Farmer dashboard.
+- Farm management.
+- Crop management.
+- Product listings.
+- Farmer-controlled pricing.
+- Purchase request management.
+- Direct buyer communication.
+- Order tracking.
+
+BUYER FEATURES:
+
+- Separate buyer registration and login.
+- Buyer dashboard.
+- Agricultural marketplace.
+- Product search and filtering.
+- Product comparison.
+- Direct farmer communication.
+- Purchase requests.
+- Price negotiation.
+- Order tracking.
+
+OTHER FEATURES:
+
+- Real weather integration.
+- Multilingual notifications.
+- PWA support.
+- Offline-ready architecture.
+- MongoDB database.
+- Node.js and Express backend.
+- Responsive mobile and desktop design.
+- README.
+- .env.example.
+- Deployment-ready structure.
+
+Do not implement physical IoT sensors or simulated IoT monitoring. IoT is completely removed from this project.
+
+---
+
+# 20. FINAL VISION – BUILD FOR REAL FARMERS
+
+FarmGuard AI should solve two important problems:
+
+**Problem 1: Farmers struggle to access agricultural information.**
+
+Solution: A multilingual AI voice assistant that allows farmers to ask questions naturally and receive answers in Telugu, Hindi, or English.
+
+**Problem 2: Farmers often depend on unnecessary intermediaries to sell their products.**
+
+Solution: A direct agricultural marketplace that connects farmers and buyers, allowing them to communicate, negotiate, agree on prices, and arrange transactions directly.
+
+Imagine this experience:
+
+A farmer opens FarmGuard AI and selects Telugu.
+
+The farmer taps the microphone and asks a farming question.
+
+The AI answers in Telugu.
+
+Later, the farmer opens the Sell Products section, adds 50 quintals of paddy, uploads photographs, and sets a selling price.
+
+A buyer opens the marketplace, finds the farmer's paddy, checks its price and quality, and sends a purchase request.
+
+The farmer receives the request and negotiates directly with the buyer.
+
+Both agree on the price and arrange collection.
+
+No unnecessary broker or middleman is involved.
+
+**This is the complete vision of FarmGuard AI.**
+
+Build a real, functional, secure, multilingual application that is easy for farmers and buyers to use.
+
+Prioritize:
+
+1. Direct farmer-to-buyer marketplace.
+2. Simple farmer-friendly user interface.
+3. Multilingual voice-first AI assistant.
+4. Gemini AI integration.
+5. Product listings and price negotiation.
+6. Secure two-role authentication (Farmer and Buyer).
+7. Direct purchase and order management.
+8. Real weather information.
+9. Notifications and offline readiness.
+
+The final product must be a working application, not just a hackathon demo or static UI.
